@@ -1,0 +1,18 @@
+name: Update GoatCounter script
+
+on:
+  schedule:
+    - cron: '23 6 1 * *'
+      timezone: 'Europe/Zurich'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update:
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: nyg/workflows/.github/workflows/update-goatcounter.yml@b44dced7974e11904b1f1c188a9333377be35a3a # v1.0.0
+    with:
+      script: docs/count.js

@@ -181,7 +181,7 @@ Sans eux, ou après un `git reset`, qui n'appelle aucun hook, relancer `python3 
 
 ### Statistiques de visite
 
-Les visites du site sont comptées par [GoatCounter](https://www.goatcounter.com), sans cookie. `docs/count.js` est une copie non modifiée de `https://gc.zgo.at/count.v4.js`, servie par le site lui-même, et `site/template.html` lui donne l'adresse du Worker Cloudflare de `worker/` : les bloqueurs qui listent les domaines de GoatCounter ne voient ainsi aucune requête vers eux. Le Worker n'accepte que `POST /hit` depuis `https://nyg.github.io` et transmet la visite à l'API de GoatCounter avec l'adresse IP, le navigateur et la langue du visiteur.
+Les visites du site sont comptées par [GoatCounter](https://www.goatcounter.com), sans cookie. `docs/count.js` est une copie non modifiée de l'un des fichiers `count.vN.js` numérotés de GoatCounter, que le workflow `Update GoatCounter script` remplace chaque mois par le plus récent au moyen d'une pull request. Il est servi par le site lui-même, et `site/template.html` lui donne l'adresse du Worker Cloudflare de `worker/` : les bloqueurs qui listent les domaines de GoatCounter ne voient ainsi aucune requête vers eux. Le Worker n'accepte que `POST /hit` depuis `https://nyg.github.io` et transmet la visite à l'API de GoatCounter avec l'adresse IP, le navigateur et la langue du visiteur.
 
 ```bash
 cd worker
