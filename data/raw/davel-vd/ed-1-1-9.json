@@ -1,0 +1,189 @@
+[
+ {
+  "slug": "ed-1-1-9",
+  "parent": null,
+  "children": [
+   "ed-1-1",
+   "ed-1-2",
+   "ed-1-3",
+   "ed-1-4",
+   "ed-1-5",
+   "ed-1-6",
+   "ed-1-7",
+   "ed-1-8",
+   "ed-1-9"
+  ],
+  "f": {
+   "Cote": "Ed 1/1-9",
+   "Titre": "Paroisse réformée de L'Abbaye.",
+   "Date(s)": "1821-07-01 - 1882-07-31 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Paroisse de L'Abbaye :\nDevenue paroisse à la réformation.\nRegistre dès 1640.\nAnnexe : Le Lieu jusqu'en 1612."
+  }
+ },
+ {
+  "slug": "ed-1-1",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/1",
+   "Titre": "Registre de naissances 1821-1853.",
+   "Date(s)": "1821-07-01 - 1853-07-22 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 30,2 X 40,4",
+   "Portée et contenu": "Naissances (1821 juillet 1 - 1853 juillet 22);\nBaptêmes de l'Eglise évangélique réformée (1821 juillet 1 - 1853 juillet 22).",
+   "Instruments de recherche": "Répertoire incorporé des naissances et baptêmes Ed 1/1 (microfilm: RMS 1/1.046.486, numérique RN-ED-1-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.046.486",
+   "Nom du fichier": "CH-ACV_RN-ED-1-1.pdf",
+   "Taille du fichier": "576.6 MiB"
+  },
+  "pdf": "8/a/7/8a74cd37617a09b99d7f083ec5b37e17d38d7860262b24dadfbd7ae2373cc99e/CH-ACV_RN-ED-1-1.pdf"
+ },
+ {
+  "slug": "ed-1-2",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/2",
+   "Titre": "Registre de naissances 1853-1875.",
+   "Date(s)": "1853-07-30 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en une partie\nFormat LxH(cm): 30,2 x 41,5",
+   "Portée et contenu": "Naissances (1853 juillet 30 - 1875 décembre 31);\nBaptêmes de l'Eglise évangélique réformée (1853 juillet 30 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire incorporé des naissances et baptêmes Ed 1/2 (microfilm: RMS 1/1.046.486, numérique RN-ED-1-2), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.046.486",
+   "Nom du fichier": "CH-ACV_RN-ED-1-2.pdf",
+   "Taille du fichier": "437.3 MiB"
+  },
+  "pdf": "c/9/d/c9d1066c1b84258c5906062b3ff8229d1cde9ef548200459bdbe6744cc290e6a/CH-ACV_RN-ED-1-2.pdf"
+ },
+ {
+  "slug": "ed-1-3",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/3",
+   "Titre": "Registre de mariages 1821-1857.",
+   "Date(s)": "1821-07-01 - 1857-08-14 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 30,2 x 41.5 / 28 x 40.5 (répertoire)",
+   "Portée et contenu": "Mariages (1821 juillet 1 - 1857 août 14).",
+   "Instruments de recherche": "Répertoire séparé des mariages Ed 1/3 (microfilm: RMS 1/1.046.487, numérique RN-ED-1-3), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.046.487",
+   "Nom du fichier": "CH-ACV_RN-ED-1-3.pdf",
+   "Taille du fichier": "534.3 MiB"
+  },
+  "pdf": "a/8/1/a8162c5d658c367c019842d5570f07f3e512e96f9a5ef2e51147a879990b4482/CH-ACV_RN-ED-1-3.pdf"
+ },
+ {
+  "slug": "ed-1-4",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/4",
+   "Titre": "Registre de mariages 1857-1875.",
+   "Date(s)": "1857-08-31 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 29,8 x 41,6 / 29,9 x 40,5 (répertoire)",
+   "Portée et contenu": "Mariages (1857 août 31 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des mariages Ed 1/4 (microfilm: RMS 1/1.046.487, numérique RN-ED-1-4), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.046.487",
+   "Nom du fichier": "CH-ACV_RN-ED-1-4.pdf",
+   "Taille du fichier": "320 MiB"
+  },
+  "pdf": "e/b/4/eb45692b3dddc06ea73e044b338b085900bde92c1d5d290835e70c15166174fd/CH-ACV_RN-ED-1-4.pdf"
+ },
+ {
+  "slug": "ed-1-5",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/5",
+   "Titre": "Registre de décès 1821-1870.",
+   "Date(s)": "1821-07-01 - 1870-10-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 32,2 x 41,3",
+   "Portée et contenu": "Décès (1821 juillet 1 - 1870 octobre 30).",
+   "Instruments de recherche": "Répertoire incorporé des décès Ed 1/5 (microfilm: RMS 1/1.046.487, numérique RN-ED-1-5), pages manuscrites, non datées",
+   "Note": "Cahier détaché comprenant les pages 139 à 146.",
+   "Cote de gestion": "RMS 1/1.046.487",
+   "Nom du fichier": "CH-ACV_RN-ED-1-5.pdf",
+   "Taille du fichier": "597.1 MiB"
+  },
+  "pdf": "d/4/4/d44b05d703eeee375ed1cca401229db9d51df365ad7a089ae5f3aa4be83da69b/CH-ACV_RN-ED-1-5.pdf"
+ },
+ {
+  "slug": "ed-1-6",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/6",
+   "Titre": "Registre de décès 1870-1875.",
+   "Date(s)": "1870-11-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 29,9 x 41,8 / 27,8 x 40,3 (répertoire)",
+   "Portée et contenu": "Décès (1870 novembre 1 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des décès Ed 1/6 (microfilm: RMS 1/1.046.487, numérique RN-ED-1-6), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.046.487",
+   "Nom du fichier": "CH-ACV_RN-ED-1-6.pdf",
+   "Taille du fichier": "107.8 MiB"
+  },
+  "pdf": "4/3/b/43b5fc2be95acf938dc89be48498c9324d15e0c182191e75f38cc60ed907a358/CH-ACV_RN-ED-1-6.pdf"
+ },
+ {
+  "slug": "ed-1-7",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/7",
+   "Titre": "Registre d'annonces de mariage 1821-1852.",
+   "Date(s)": "1821-07-01 - 1852-01-18 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en une partie\nFormat LxH(cm): 26,2 x 39,9",
+   "Portée et contenu": "Annonces de mariage (1821 juillet 1 - 1852 janvier 18).",
+   "Instruments de recherche": "Répertoire séparé des annonces de mariage Ed 1/7 (microfilm: RM 299.4, numérique RN-ED-1-7), pages manuscrites, non datées",
+   "Note": "Erreur de numérotation. Après les pages 109-110, viennent les pages 211-212. Les pages 111-210, 295-296 et 360 sont inexistantes.",
+   "Cote de gestion": "RM 299.4",
+   "Nom du fichier": "CH-ACV_RN-ED-1-7.pdf",
+   "Taille du fichier": "465.1 MiB"
+  },
+  "pdf": "d/f/1/df19c0857dee70491637754dc895d763fff5c23b44508d7d382804e1b6843511/CH-ACV_RN-ED-1-7.pdf"
+ },
+ {
+  "slug": "ed-1-8",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/8",
+   "Titre": "Registre d'annonces de mariage 1852-1868.",
+   "Date(s)": "1852-01-18 - 1868-05-20 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en une partie\nFormat LxH(cm): 27,2 x 45",
+   "Portée et contenu": "Annonces de mariage (1852 janvier 18 - 1868 mai 20).",
+   "Instruments de recherche": "Répertoire incorporé des annonces de mariages Ed 1/8 (microfilm: RM 299.4, numérique RN-ED-1-8), pages manuscrites, non datées",
+   "Cote de gestion": "RM 299.4",
+   "Nom du fichier": "CH-ACV_RN-ED-1-8.pdf",
+   "Taille du fichier": "227.7 MiB"
+  },
+  "pdf": "c/8/6/c869de5c4d9adce2a614f084861fd454c2f813b973de7c1c6913e08ea25b40bf/CH-ACV_RN-ED-1-8.pdf"
+ },
+ {
+  "slug": "ed-1-9",
+  "parent": "ed-1-1-9",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 1/9",
+   "Titre": "Registre d'annonces de mariage 1868-1882.",
+   "Date(s)": "1868-05-03 - 1882-07-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 29.2 x 39,4",
+   "Portée et contenu": "Annonces de mariage (1868 mai 3 - 1882 juillet 31).",
+   "Instruments de recherche": "Répertoire incorporé des annonces de mariages Ed 1/9 (microfilm: RM 299.4, numérique RN-ED-1-9), pages manuscrites, non datées",
+   "Note": "Série pages blanches, de la page 151 jusqu'au répertoire incorporé.",
+   "Cote de gestion": "RM 299.4",
+   "Nom du fichier": "CH-ACV_RN-ED-1-9.pdf",
+   "Taille du fichier": "224.7 MiB"
+  },
+  "pdf": "b/1/9/b19af60a9eaf62571593f1bfd1cfeed0cd81e34b44cf769bade9099f6ab30b8a/CH-ACV_RN-ED-1-9.pdf"
+ }
+]

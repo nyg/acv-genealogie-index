@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "eb-1-1-6",
+  "parent": null,
+  "children": [
+   "eb-1-1",
+   "eb-1-2",
+   "eb-1-3",
+   "eb-1-4",
+   "eb-1-5",
+   "eb-1-6"
+  ],
+  "f": {
+   "Cote": "Eb 1/1-6",
+   "Titre": "Registres de la paroisse réformée de L'Abbaye et de la commune de l'Abbaye",
+   "Date(s)": "1640-08-30 - 1821-06-30 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Paroisse de L'Abbaye :\nDevenue paroisse à la réformation.\nRegistre dès 1640.\nAnnexe : Le Lieu jusqu'en 1612."
+  }
+ },
+ {
+  "slug": "eb-1-1",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/1",
+   "Titre": "Paroisse réformée de L'Abbaye",
+   "Date(s)": "1640-08-30 - 1706-12-25 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "3 volumes en 2 parties\nFormat LxH(cm): 10,9 X 31,6 / AR: 27,1 x 39,3 (répertoire) / BR: 27,7 x 39,9 (répertoire)",
+   "Portée et contenu": "Baptêmes (1640 août 30 - 1706 décembre 25), pp. 1-229;\nMariages (tête-bêche) (1650 janvier 7 - 1689 août 12), pp.tête-bêche 1-13.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 1/1 (microfilm: RMS 1/128.673, numérique: RN-EB-1-1), pages manuscrites, non datées\nRépertoire séparé des mariages Eb 1/1 (microfilm: RMS 1/128.673, numérique: RN-EB-1-1), pages manuscrites, non datées",
+   "Note": "Fortes tâches.",
+   "Cote de gestion": "RMS 1/128.673",
+   "Nom du fichier": "CH-ACV_RN-EB-1-1.pdf",
+   "Taille du fichier": "239.9 MiB"
+  },
+  "pdf": "3/8/6/386e4031203158790666d8d3775abaddad7fc57e208263b7e87840062c9fbfa4/CH-ACV_RN-EB-1-1.pdf"
+ },
+ {
+  "slug": "eb-1-2",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/2",
+   "Titre": "Paroisse réformée de L'Abbaye",
+   "Date(s)": "1696-09-11 - 1768-09-18 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "3 volumes en 3 parties\nFormat LxH(cm): 16 x 41,1 / AR: 27,8 x 39 (répertoire) / BR: 27,8 x 39,2 (répertoire) x 0,5 (répertoires)",
+   "Portée et contenu": "Baptêmes (1696 septembre 11 - 1768 septembre 18) et Naissances (1759 avril 19 - 1768 août 19) pp. 0-240;\nMariages (1722 juin 15 - 1768 août 18), pp.tête-bêche 1-5 et 10-33\nCatéchumènes (1722, 1724 et 1725), pp.tête-bêche 7-8.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 1/2 (microfilm: RMS 1/128.673, numérique: RN-EB-1-2), pages manuscrites, non datées\nRépertoire séparé des mariages Eb 1/2 (microfilm: RMS 1/128.673, numérique: RN-EB-1-2), pages manuscrites, non datées\nPas de répertoire pour les catéchumènes",
+   "Note": "La page lettre R du répertoire BR est consolidée.",
+   "Cote de gestion": "RMS 1/128.673",
+   "Nom du fichier": "CH-ACV_RN-EB-1-2.pdf",
+   "Taille du fichier": "430.2 MiB"
+  },
+  "pdf": "5/1/5/51592d55ecee23a1868b905e7c45940ac50021b0c4a7429c33ff33089fa2e2a9/CH-ACV_RN-EB-1-2.pdf"
+ },
+ {
+  "slug": "eb-1-3",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/3",
+   "Titre": "Paroisse réformée de L'Abbaye",
+   "Date(s)": "1728-01-01 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "3 volumes en 1 partie\nFormat LxH(cm): 18 x 24,6 / AR1: 27,7 x 39 (répertoire) / AR2: 27,6 x 39 (répertoire)",
+   "Portée et contenu": "Décès (1728 janvier 1 - 1821 juin 30), pp. 0-264.",
+   "Instruments de recherche": "Répertoire séparé des décès de 1728 à 1779 Eb 1/3 (microfilm: RMS 1/128.673, numérique: RN-EB-1-3), pages manuscrites, non datées\nRépertoire séparé des décès de 1780 à 1821 Eb 1/3 (microfilm: RMS 1/128.673, numérique: RN-EB-1-3), pages manuscrites, non datées",
+   "Note": "Dès la page 265, pages blanches jusqu'à la fin du registre.",
+   "Cote de gestion": "RMS 1/128.674",
+   "Nom du fichier": "CH-ACV_RN-EB-1-3.pdf",
+   "Taille du fichier": "278.3 MiB"
+  },
+  "pdf": "4/b/a/4ba82741b721fdea3ff3e41298f8be1c9addc06e3539b12cb814e1db92b28a63/CH-ACV_RN-EB-1-3.pdf"
+ },
+ {
+  "slug": "eb-1-4",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/4",
+   "Titre": "Paroisse réformée de L'Abbaye",
+   "Date(s)": "1768-07-19 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 2 parties\nFormat LxH(cm): 17,5 x 42,1 / 27,8 x 39,2 (répertoire)",
+   "Portée et contenu": "Baptêmes (1768 juillet 19 - 1821 juin 30), pp. 0-272;\nCopie du registre des Baptême de Genève (tête-bêche) (1764 juillet 8 - 1819 juin 18), pp. tête-bêche 0-50.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 1/4 (microfilm: RMS 1/128.673, numérique: RN-EB-1-4), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.674",
+   "Nom du fichier": "CH-ACV_RN-EB-1-4.pdf",
+   "Taille du fichier": "430.1 MiB"
+  },
+  "pdf": "6/e/2/6e2dad2ba846fa39df37eb4022801686bbfe13851cbcdb16a3b6b6d63d864454/CH-ACV_RN-EB-1-4.pdf"
+ },
+ {
+  "slug": "eb-1-5",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/5",
+   "Titre": "Paroisse réformée de L'Abbaye",
+   "Date(s)": "1768-08-20 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "3 volumes en 2 parties\nFormat LxH(cm): 17,3 x 42 / AR: 27,7 x 39,1 (répertoire) / BR: 27,7 X 39,1 (répertoire)",
+   "Portée et contenu": "Mariages (1768 août 20 - 1821 juin 30), pp. 0-71;\nMariages bénis ailleurs (1769 mai 21 - 1821 juin 24), pp.tête-bêche 1-104.",
+   "Instruments de recherche": "Répertoire séparé des mariages Eb 1/5 (microfilm: RMS 1/128.673, numérique: RN-EB-1-5), pages manuscrites, non datées\nRépertoire séparé des promesses de mariage Eb 1/5 (microfilm: RMS 1/128.673, numérique: RN-EB-1-5), pages manuscrites, non datées",
+   "Note": "Série pages blanches, de la page 72 jusqu'aux mariages bénis ailleurs.",
+   "Cote de gestion": "RMS 1/128.672",
+   "Nom du fichier": "CH-ACV_RN-EB-1-5.pdf",
+   "Taille du fichier": "296.9 MiB"
+  },
+  "pdf": "f/d/7/fd7b6fdc66327ad7865ccd24a54d74c9c60b1f117d3e2d4c908e34f4ee27cadd/CH-ACV_RN-EB-1-5.pdf"
+ },
+ {
+  "slug": "eb-1-6",
+  "parent": "eb-1-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 1/6",
+   "Titre": "Commune de l'Abbaye",
+   "Date(s)": "1730-09-12 - 1817-01-05 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 22 x 33,5",
+   "Source immédiate d'acquisition ou de transfert": "Versé par le Service de la population le 9 décembre 2009.",
+   "Portée et contenu": "Baptêmes (1799 juin 2 - 1817 janvier 5), pp. 1-91.\nBaptêmes enregistrés en dehors de la paroisse (tête-bêche) (1730 septembre 12 - 1814 février 10), pp.tête-bêche 1-14.\nDescription au fil des pages\nPages 1-91: Baptêmes (1799 juin 2 - 1817 janvier 5).\nA la suite: série de pages blanches non numérotées.\nTête-bêche: pages 1-14: Baptêmes extraits de registres d'autres paroisses ou localités concernant des enfants originaires de l'Abbaye (1730 septembre 12 - 1814 février 10).",
+   "Instruments de recherche": "Sans répertoire correspondant",
+   "Note": "Série de pages blanches, de la page 92 jusqu'aux baptêmes enregistrés en dehors de la paroisse.",
+   "Nom du fichier": "CH-ACV_RN-EB-1-6.pdf",
+   "Taille du fichier": "104.5 MiB"
+  },
+  "pdf": "2/0/9/209a243400dc13871d3de9c49e14c751f248978ea5f8f60c2c316f3ed76ad00c/CH-ACV_RN-EB-1-6.pdf"
+ }
+]

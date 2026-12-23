@@ -112,6 +112,18 @@ Erreurs relevées dans les inventaires de davel-vd.ch et davel.vd.ch en construi
 | [Ed 71/50](https://davel-vd.ch/ed-71-50) | Lausanne | Date(s) | 1842-01-14 - 1864-07-16 | 1842-01-14 - 1846-07-16 | Le dernier acte (p. 555, PDF 570) est du 16 juillet 1846, et le registre est clos le même jour ; le titre et la Portée et contenu disent 1842-1846, et Ed 71/51 commence le 16 juillet 1846. | |
 | [Ed 129/9](https://davel-vd.ch/ed-129-9) | La Tour-de-Peilz | Note | Série de pages blanches, de la page 85 jusqu'au répertoire. | Série de pages blanches, de la page 185 jusqu'au répertoire. | Les pp. 85-184 (PDF 92-191) portent des annonces jusqu'en 1881 ; les pages blanches commencent à la p. 185 (PDF 192). | |
 | [SB 23/37](https://davel.vd.ch/detail.aspx?ID=589499) | Bex | Dates et dates de création | 1887 | 1888 | Titre : Mariages A 1888 et Naissances 1888 ; SB 23/36 couvre 1887 et SB 23/38 1888. | |
+| [SB 115/275-280](https://davel.vd.ch/detail.aspx?ID=613728) | Le Sentier | Cote | SB 115/275-280 | SB 115/279-284 | La série contient les boîtes SB 115/279 à 284 ; SB 115/273-276 est à L'Abbaye et SB 115/277-278 au Brassus. Même coquille dans les « Unités de description associées » de [SB 267/56](https://davel-vd.ch/sb-267-56). | |
+| [SB 115/886-888](https://davel.vd.ch/detail.aspx?ID=617831) | Le Brassus | Rattachement | SB 115/887 (1942-1946) et 888 (1947-1950) sous Le Brassus | SB 115/887-888 sous Le Chenit | L'arrondissement du Brassus est réuni à celui du Sentier dès le 1er juin 1942 pour former Le Chenit, d'après la note de la série ; SB 115/889-890 (Le Sentier) s'arrête en 1942 et aucune autre boîte ne couvre Le Chenit de 1942 à 1950. Même rattachement dans les « Unités de description associées » de [SB 267/54](https://davel-vd.ch/sb-267-54) et [SB 267/56](https://davel-vd.ch/sb-267-56). | |
+| [SB 23/520](https://davel.vd.ch/detail.aspx?ID=599054) | Le Sentier | Dates | 1879-1880 | 1877-1878 | Titre et dates de création : 1877-1878 ; SB 23/521 couvre 1879-1880. | |
+| [SB 23/537](https://davel.vd.ch/detail.aspx?ID=599077) | Le Lieu | Titre | Décès B 1885-1885 | Décès B 1885-1886 | Mariages et naissances de la boîte : 1885-1886 ; SB 23/538 reprend en 1887. | |
+| [SB 23/541](https://davel.vd.ch/detail.aspx?ID=599081) | Le Lieu | Dates | 1876-1877 | 1877-1894 | Titre (pièces diverses 1877-1894, actes 1893-1894) et dates de création : 1877-1894. | |
+| [SB 23/1648](https://davel.vd.ch/detail.aspx?ID=609680) | Le Brassus | Dates | 1895-1892 | 1895-1902 | Titre et dates de création : 1895-1902. | |
+| [SB 23/1653](https://davel.vd.ch/detail.aspx?ID=609686) | Le Sentier | Dates de création | 1901 - 1902 | 1900 - 1901 | Titre et dates : 1900-1901 ; SB 23/1654 reprend en 1902. | |
+| [SB 23/1661](https://davel.vd.ch/detail.aspx?ID=609693) | Le Lieu | Dates | 1900-1901 | 1899-1901 | Titre (naissances et décès B 1899-1901) et dates de création : 1899-1901. | |
+| [SB 115/286](https://davel.vd.ch/detail.aspx?ID=615514) | Le Lieu | Dates | 1916-1917 | 1916-1920 | Titre et dates de création : 1916-1920 ; SB 115/287 reprend en 1921. | |
+| [Ec 18 bis/2](https://davel.vd.ch/detail.aspx?ID=178083) | Le Brassus | Dates | 1839-1875 | 1837-1875 | Titre : naissances 1837-1869 ; la série est datée 1837-1875. | |
+| [SB 269/56/2](https://davel.vd.ch/detail.aspx?ID=1335859) | Le Sentier puis Le Chenit | Dates | 1831 juillet 15 - 1929 décembre 29 | 1831 juillet 15 - 1928 décembre 29 | Le dernier registre, SB 269/56/2/8, va jusqu'au 29 décembre 1928, comme le sous-fonds. | |
+| [Ed 73/1](https://davel-vd.ch/ed-73-1) | Le Lieu | Portée et contenu | Baptêmes … (1 juillet 1821 - 3 mars 18) | Baptêmes … (1 juillet 1821 - 3 mars 1851) | Année coupée ; les naissances du même registre vont jusqu'au 3 mars 1851. | |
 
 ## À vérifier sur le PDF
 
@@ -130,6 +142,7 @@ Les dates de la fiche ne couvrent pas celles du contenu, ou la pagination du PDF
 | [SB 269/101/2/6](https://davel.vd.ch/detail.aspx?ID=1336546) | Vevey | Dates | 1919 septembre 17 - 1928 décembre 22 | [SB 269/101/2/5](https://davel.vd.ch/detail.aspx?ID=1336545) va jusqu'au 17 avril 1923, soit 1923 ici, soit 1919 là-bas. SB 269 n'a pas de PDF en ligne : seul le registre peut trancher. | |
 | [Eb 90/4](https://davel-vd.ch/eb-90-4) | Noville | Portée et contenu | Baptêmes (1813 mai 30 - 1821 juin 30) pp.tête-bêche 0-105 | Les baptêmes 1813-1821 n'occupent que les pp. 0-25 environ (PDF 99 à 85). Les pp. 26-105 (PDF 84 à 46) portent des actes de 1777 à 1836 : p. 37, 1787-1789 ; p. 77, déclarations de naissance de 1824 et baptêmes au temple de Chessel ; p. 102, 1836. La fiche les ignore et date le registre dès 1813. | |
 | [Ed 129/6](https://davel-vd.ch/ed-129-6) | La Tour-de-Peilz | Note | Cahier des pages 305 à 308 décalé entre pages 312 et 313. | Dans le PDF, les pp. 303-314 se suivent dans l'ordre (PDF 312-323) : cahier remis en place avant la prise de vue, ou note erronée. | |
+| [SB 269/55/2/5](https://davel.vd.ch/detail.aspx?ID=1335843) | Le Lieu | Dates | 1925 novembre 13 - 1928 décembre 22 | [SB 269/55/2/4](https://davel.vd.ch/detail.aspx?ID=1335842) s'arrête au 10 novembre 1922 : trois ans sans mariage hors arrondissement, ou 1922 au lieu de 1925. SB 269 n'a pas de PDF en ligne : seul le registre peut trancher. | |
 
 ## Entrées absentes de davel.vd.ch
 

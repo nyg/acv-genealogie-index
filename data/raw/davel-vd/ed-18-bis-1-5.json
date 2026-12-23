@@ -1,0 +1,110 @@
+[
+ {
+  "slug": "ed-18-bis-1-5",
+  "parent": null,
+  "children": [
+   "ed-18-bis-1",
+   "ed-18-bis-2",
+   "ed-18-bis-3",
+   "ed-18-bis-4",
+   "ed-18-bis-5"
+  ],
+  "f": {
+   "Cote": "Ed 18 bis/1-5",
+   "Titre": "Paroisse réformée du Brassus.",
+   "Date(s)": "1836-01-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Dépendance du Sentier, paroisse du Chenit, érigée en suffragance paroissiale en 1835, devenue annexe du Sentier en 1846, rétablie en 1853.\nRegistres dès 1836.\nComprend le sud de la commune du Chenit avec les hameaux : du Brassus, du Campe, des Piguet-Dessus et Dessous, de la Combe du Moussillon et du Bas du Chenit."
+  }
+ },
+ {
+  "slug": "ed-18-bis-1",
+  "parent": "ed-18-bis-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 18 bis/1",
+   "Titre": "Registre de naissances 1836-1868.",
+   "Date(s)": "1836-01-01 - 1868-08-11 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 31 x 41",
+   "Portée et contenu": "Naissances (1836 janvier 1 - 1868 août 11);\nBaptêmes de l'Eglise évangélique réformée (1836 janvier 1 - 1868 août 11).",
+   "Instruments de recherche": "Répertoire incorporé des naissances et baptêmes Ed 18 bis/1 (microfilm: RMS 1/128.742, numérique RN-ED-18BIS-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.742",
+   "Nom du fichier": "CH-ACV_RN-ED-18BIS-1.pdf",
+   "Taille du fichier": "746.5 MiB"
+  },
+  "pdf": "e/0/3/e03e3523e9e5b245b7980399db072a0b80731b85fcfd4fcc8138034f1497cf20/CH-ACV_RN-ED-18BIS-1.pdf"
+ },
+ {
+  "slug": "ed-18-bis-2",
+  "parent": "ed-18-bis-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 18 bis/2",
+   "Titre": "Registre de naissances 1868-1875.",
+   "Date(s)": "1868-08-11 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 29,8 x 41,5",
+   "Portée et contenu": "Naissances (1868 août 11 - 1875 décembre 31);\nBaptêmes de l'Eglise évangélique réformée (1868 août 11 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire incorporé des naissances et baptêmes Ed 18 bis/2 (microfilm: RMS 1/128.742, numérique RN-ED-18BIS-2), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.742",
+   "Nom du fichier": "CH-ACV_RN-ED-18BIS-2.pdf",
+   "Taille du fichier": "264.8 MiB"
+  },
+  "pdf": "c/6/0/c60e16f672bf3dba2c9b39c4c14bb04f12b9d27294b776139aad120a3d09f146/CH-ACV_RN-ED-18BIS-2.pdf"
+ },
+ {
+  "slug": "ed-18-bis-3",
+  "parent": "ed-18-bis-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 18 bis/3",
+   "Titre": "Registre de mariages 1836-1875.",
+   "Date(s)": "1836-01-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 30,4 x 41,5 / 27,8 x 40,4 (répertoire)",
+   "Portée et contenu": "Mariages (1836 janvier 1 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des mariages Ed 18 bis/3 (microfilm: RMS 1/1.047.354, numérique RN-ED-18BIS-3), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.047.354",
+   "Nom du fichier": "CH-ACV_RN-ED-18BIS-3.pdf",
+   "Taille du fichier": "416.4 MiB"
+  },
+  "pdf": "8/5/6/856b226b13be935f38ab41bd51dd750e3188a7ad67807eb1c27d00b8298bba7f/CH-ACV_RN-ED-18BIS-3.pdf"
+ },
+ {
+  "slug": "ed-18-bis-4",
+  "parent": "ed-18-bis-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 18 bis/4",
+   "Titre": "Registre de décès 1836-1875.",
+   "Date(s)": "1836-01-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volume en 1 partie\nFormat LxH(cm): 30,2 x41,6 / 28 x 40,3 (répertoire)",
+   "Portée et contenu": "Décès (1836 janvier 1 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des décès Ed 18 bis/4 (microfilm: RMS 1/1.047.354, numérique RN-ED-18BIS-4), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.047.354",
+   "Nom du fichier": "CH-ACV_RN-ED-18BIS-4.pdf",
+   "Taille du fichier": "523.5 MiB"
+  },
+  "pdf": "a/d/8/ad8c60473156997ab418e126c3626c64de3b49ba4281595eb0ceccb4effd70a4/CH-ACV_RN-ED-18BIS-4.pdf"
+ },
+ {
+  "slug": "ed-18-bis-5",
+  "parent": "ed-18-bis-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 18 bis/5",
+   "Titre": "Registre d'annonces de mariage et catéchumènes 1837-1875.",
+   "Date(s)": "1837-03-24 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 27,1 X 42,4 x 4,6",
+   "Portée et contenu": "Annonces de mariage (1837 octobre 2 - 1875 décembre 31) pages 1-195;\nListe des catéchumènes (tête-bêche) (1837 mars 24 - 1843 mai 25) pages tête-bêche 201-208.",
+   "Instruments de recherche": "Répertoire incorporé des annonces de mariages Ed 18 bis/5 (microfilm: RM 22000.4, numérique RN-ED-18BIS-5), pages manuscrites, non datées\nAucun répertoire correspondant pour les catéchumènes",
+   "Cote de gestion": "RM 22000.4",
+   "Nom du fichier": "CH-ACV_RN-ED-18BIS-5.pdf",
+   "Taille du fichier": "299.6 MiB"
+  },
+  "pdf": "7/c/f/7cf9ea2bbf6b6511616232b56ddf791545904299f4c667b731ef5c8631b18431/CH-ACV_RN-ED-18BIS-5.pdf"
+ }
+]

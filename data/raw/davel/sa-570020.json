@@ -1,0 +1,100 @@
+[
+ {
+  "slug": "sa-570020",
+  "parent": null,
+  "text": "SB 23/515-518 Le Brassus (arrondissement de l'état civil), 1876-1894 (Série)",
+  "children": [
+   "sa-598678",
+   "sa-599050",
+   "sa-599051",
+   "sa-599052"
+  ],
+  "f": {
+   "Ref. code": "SB 23/515-518",
+   "Title": "Le Brassus (arrondissement de l'état civil)",
+   "Dates": "1876-1894 (dates de constitution des lots qui comprennent des pièces antérieures)",
+   "Creation date(s)": "1876 - 1894",
+   "Level": "Série",
+   "Importance matérielle": "4 boîtes",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (SB 23).",
+   "Language": "Français et autres langues",
+   "Notes": "Arrondissement (fraction de la commune du Chenit) crée le 1er janvier 1876 (Arrêté du 1er décembre 1875). Fusionne par arrêté du 18 mai 1942 avec l'arrondissement du Sentier, pour former l'arrondissement du Chenit dès le 1er juin 1942.\nComprend:\n- Le Brassus\n- La Combe\n- La Combe du Moussillon\n- Le Bas-du-Chenit\n- Le Campe\n- Les Piguet",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=570020",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-598678",
+  "parent": "sa-570020",
+  "text": "SB 23/515 - Publications de mariage 1876-1878, 1876-1878 (Sous-série)",
+  "f": {
+   "Ref. code": "SB 23/515",
+   "Title": "- Publications de mariage 1876-1878",
+   "Dates": "1876-1878",
+   "Creation date(s)": "1876 - 1878",
+   "Level": "Sous-série",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (SB 23).",
+   "Language": "Français et autres langues",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=598678",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-599050",
+  "parent": "sa-570020",
+  "text": "SB 23/516 - Publications de mariage 1879-1882, 1879-1882 (Sous-série)",
+  "f": {
+   "Ref. code": "SB 23/516",
+   "Title": "- Publications de mariage 1879-1882",
+   "Dates": "1879-1882",
+   "Creation date(s)": "1879 - 1882",
+   "Level": "Sous-série",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (SB 23).",
+   "Language": "Français et autres langues",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=599050",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-599051",
+  "parent": "sa-570020",
+  "text": "SB 23/517 - Publications de mariage 1883-1889, 1883-1889 (Sous-série)",
+  "f": {
+   "Ref. code": "SB 23/517",
+   "Title": "- Publications de mariage 1883-1889",
+   "Dates": "1883-1889",
+   "Creation date(s)": "1883 - 1889",
+   "Level": "Sous-série",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (SB 23).",
+   "Language": "Français et autres langues",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=599051",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-599052",
+  "parent": "sa-570020",
+  "text": "SB 23/518 - Publications de mariage 1890-1894, 1890-1894 (Sous-série)",
+  "f": {
+   "Ref. code": "SB 23/518",
+   "Title": "- Publications de mariage 1890-1894",
+   "Dates": "1890-1894",
+   "Creation date(s)": "1890 - 1894",
+   "Level": "Sous-série",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (SB 23).",
+   "Language": "Français et autres langues",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=599052",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ }
+]

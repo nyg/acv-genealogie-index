@@ -1,0 +1,131 @@
+[
+ {
+  "slug": "ed-73-1-6",
+  "parent": null,
+  "children": [
+   "ed-73-1",
+   "ed-73-2",
+   "ed-73-3",
+   "ed-73-4",
+   "ed-73-5",
+   "ed-73-6"
+  ],
+  "f": {
+   "Cote": "Ed 73/1-6",
+   "Titre": "Paroisse réformée du Lieu.",
+   "Date(s)": "1821-07-01 - 1870-11-29 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Paroisse du Lieu :\nParoisse médiévale devenue annexe de L'Abbaye en 1536, séparée en 1612.\nRegistres dès 1640.\nComprend : Le Chenit jusqu'en 1688.\nAnnexe : Les Charbonnières, sauf les décès (à L'Abbaye)."
+  }
+ },
+ {
+  "slug": "ed-73-1",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/1",
+   "Titre": "Registre de naissances 1821-1851.",
+   "Date(s)": "1821-07-01 - 1851-03-03 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 30,3 x 42,1 x 4/ 27,7 x 39,2 x 5 (répertoire)",
+   "Portée et contenu": "Naissances (1821 juillet 1 - 1851 mars 3);\nBaptêmes de l'Eglise évangélique réformée (1 juillet 1821 - 3 mars 18).",
+   "Instruments de recherche": "Répertoire séparé des naissances et baptêmes Ed 73/1 (microfilm: RMS 1/1.044.886, numérique: RN-ED-73-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.044.886",
+   "Nom du fichier": "CH-ACV_RN-ED-73-1.pdf",
+   "Taille du fichier": "653.9 MiB"
+  },
+  "pdf": "2/6/2/2628beaef1e4f572cc099404498e31f85845b23fef354eafc9764ed37f54c506/CH-ACV_RN-ED-73-1.pdf"
+ },
+ {
+  "slug": "ed-73-2",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/2",
+   "Titre": "Registre de naissances 1851-1875.",
+   "Date(s)": "1851-03-20 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 32 x 41.5 x 5",
+   "Portée et contenu": "Naissances (1851 mars 20 - 1875 décembre 31);\nBaptêmes de l'Eglise évangélique réformée (1851 mars 20 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire incorporé des naissances et baptêmes Ed 73/2 (microfilm: RMS 1/1.044.886, numérique: RN-ED-73-2), pages manuscrites, non datées",
+   "Note": "La page M du répertoire est consolidée.",
+   "Cote de gestion": "RMS 1/1.044.886",
+   "Nom du fichier": "CH-ACV_RN-ED-73-2.pdf",
+   "Taille du fichier": "463.6 MiB"
+  },
+  "pdf": "f/7/0/f70e950d79eabd9309d352997d5cc7872f3df23c9e4d811146c91185032623a6/CH-ACV_RN-ED-73-2.pdf"
+ },
+ {
+  "slug": "ed-73-3",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/3",
+   "Titre": "Registre de mariages 1821-1875.",
+   "Date(s)": "1821-07-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 30 x 41,2 / 28 x 38,9 (répertoire)",
+   "Portée et contenu": "Mariages (1821 juillet 1 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des mariages Ed 73/3 (microfilm: RMS 1/1.044.887, numérique: RN-ED-73-3), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/1.044.887",
+   "Nom du fichier": "CH-ACV_RN-ED-73-3.pdf",
+   "Taille du fichier": "448.4 MiB"
+  },
+  "pdf": "2/9/e/29eef8802032fe0dd46951db25afe1fabdbe210ff8f393ca3674c0cfe6003346/CH-ACV_RN-ED-73-3.pdf"
+ },
+ {
+  "slug": "ed-73-4",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/4",
+   "Titre": "Registre de décès 1821-1875.",
+   "Date(s)": "1821-07-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 30,3 x 41,4 x 5/ 29 x 39 (répertoire)",
+   "Portée et contenu": "Décès (1821 juillet 1 - 1875 décembre 31).",
+   "Instruments de recherche": "Répertoire séparé des décès Ed 73/4 (microfilm: RMS 1/1.044.887, numérique: RN-ED-73-4), pages manuscrites, non datées",
+   "Note": "Page 335 consolidée.",
+   "Cote de gestion": "RMS 1/1.044.887",
+   "Nom du fichier": "CH-ACV_RN-ED-73-4.pdf",
+   "Taille du fichier": "619.4 MiB"
+  },
+  "pdf": "7/e/b/7eb0a5f1f5216ccc5e9540ce7a4c75baa7cee3cb97e96334f528549ea437e909/CH-ACV_RN-ED-73-4.pdf"
+ },
+ {
+  "slug": "ed-73-5",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/5",
+   "Titre": "Registre d'annonces de mariage 1821-1855.",
+   "Date(s)": "1821-07-01 - 1855-12-16 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 26,8 x 39,5",
+   "Portée et contenu": "Annonces de mariage (1821 juillet 1 - 1855 décembre 16).",
+   "Instruments de recherche": "Répertoire incorporé des annonces de mariages Ed 73/5 (microfilm: RM 22001.17, numérique: RN-ED-73-5), pages manuscrites, non datées",
+   "Cote de gestion": "RM 22001.16 (jusqu'à la page 204) et RM 22001.17 (dès la page 205)",
+   "Nom du fichier": "CH-ACV_RN-ED-73-5.pdf",
+   "Taille du fichier": "457.1 MiB"
+  },
+  "pdf": "8/c/b/8cb2df098ff6111a10a39c1d3669c32a618538045c5194c72bc7b298623a0a10/CH-ACV_RN-ED-73-5.pdf"
+ },
+ {
+  "slug": "ed-73-6",
+  "parent": "ed-73-1-6",
+  "type": "Item",
+  "f": {
+   "Cote": "Ed 73/6",
+   "Titre": "Registre d'annonces de mariage 1856-1872.",
+   "Date(s)": "1856-01-06 - 1872-04-16 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 23,3 x 35",
+   "Portée et contenu": "Annonces de mariage (1856 janvier 6 - 1872 avril 16).",
+   "Instruments de recherche": "Répertoire incorporé des annonces de mariages Ed 73/6 (microfilm: RM 22001.17, numérique: RN-ED-73-6), pages manuscrites, non datées",
+   "Cote de gestion": "RM 22001.17",
+   "Nom du fichier": "CH-ACV_RN-ED-73-6.pdf",
+   "Taille du fichier": "232.1 MiB"
+  },
+  "pdf": "9/7/9/979e5f411309420de2870fb3b9ba7a7d8c62a76e8dd9c43e3858397305b5e854/CH-ACV_RN-ED-73-6.pdf"
+ }
+]

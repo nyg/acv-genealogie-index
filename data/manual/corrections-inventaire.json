@@ -105,5 +105,19 @@
  {"cote": "Ed 71/26", "field": "Portée et contenu", "published": "1863 janvier 15", "corrected": "1836 janvier 15"},
  {"cote": "Ed 71/50", "field": "Date(s)", "published": "1842-01-14 - 1864-07-16", "corrected": "1842-01-14 - 1846-07-16"},
  {"cote": "SB 23/37", "field": "Dates", "published": "1887", "corrected": "1888"},
- {"cote": "SB 23/37", "field": "Creation date(s)", "published": "1887", "corrected": "1888"}
+ {"cote": "SB 23/37", "field": "Creation date(s)", "published": "1887", "corrected": "1888"},
+ {"cote": "SB 115/275-280", "field": "Ref. code", "published": "SB 115/275-280", "corrected": "SB 115/279-284"},
+ {"cote": "SB 267/56", "field": "Unités de description associées", "published": "SB 115/275-280", "corrected": "SB 115/279-284"},
+ {"cote": "SB 267/56", "field": "Unités de description associées", "published": "SB 115/889-890", "corrected": "SB 115/887-890"},
+ {"cote": "SB 267/54", "field": "Unités de description associées", "published": "SB 115/886-888", "corrected": "SB 115/886"},
+ {"cote": "SB 23/520", "field": "Dates", "published": "1879-1880", "corrected": "1877-1878"},
+ {"cote": "SB 23/537", "field": "Title", "published": "Décès B 1885-1885", "corrected": "Décès B 1885-1886"},
+ {"cote": "SB 23/541", "field": "Dates", "published": "1876-1877", "corrected": "1877-1894"},
+ {"cote": "SB 23/1648", "field": "Dates", "published": "1895-1892", "corrected": "1895-1902"},
+ {"cote": "SB 23/1653", "field": "Creation date(s)", "published": "1901 - 1902", "corrected": "1900 - 1901"},
+ {"cote": "SB 23/1661", "field": "Dates", "published": "1900-1901", "corrected": "1899-1901"},
+ {"cote": "SB 115/286", "field": "Dates", "published": "1916-1917", "corrected": "1916-1920"},
+ {"cote": "Ec 18 bis/2", "field": "Dates", "published": "1839-1875", "corrected": "1837-1875"},
+ {"cote": "SB 269/56/2", "field": "Dates", "published": "1929 décembre 29", "corrected": "1928 décembre 29"},
+ {"cote": "Ed 73/1", "field": "Portée et contenu", "published": "3 mars 18)", "corrected": "3 mars 1851)"}
 ]

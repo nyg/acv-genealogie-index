@@ -1,0 +1,266 @@
+[
+ {
+  "slug": "eb-126-1-14",
+  "parent": null,
+  "children": [
+   "eb-126-1",
+   "eb-126-2",
+   "eb-126-3",
+   "eb-126-4",
+   "eb-126-5",
+   "eb-126-6",
+   "eb-126-7",
+   "eb-126-8",
+   "eb-126-10",
+   "eb-126-11",
+   "eb-126-12",
+   "eb-126-13",
+   "eb-126-14"
+  ],
+  "f": {
+   "Cote": "Eb 126/1-14",
+   "Titre": "Registres de la paroisse réformée du Sentier.",
+   "Date(s)": "1688-06-10 - 1907-03-24 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Paroisse du Sentier :\nLe Chenit : d'abord annexe du Lieu dès 1613, érigée en paroisse séparée du Chenit en 1704, devenue paroisse du Sentier en 1833 lors de la création de la suffragance du Brassus.\nRegistres dès 1688.\nComprend depuis 1835 : le nord de la commune avec les hameaux : du Sentier, de l'Orient de l'Orbe, des Auberts et du Solliat.\nAnnexe : Le Brassus (1846-1853), détaché en 1835, avec registres distincts dès 1836.\nLa cote Eb 126/9 est non utilisée."
+  }
+ },
+ {
+  "slug": "eb-126-1",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/1",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1688-06-10 - 1726-05-05 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 2 parties\nFormat LxH(cm): 9,4 x 25,2 / AR 1: 27,9 x 39,8 (répertoire)",
+   "Portée et contenu": "Baptêmes (1688 juin 10 - 1726 mai 5) pages 1-377 et page 378 en tête-bêche;\nMariages (1694 avril 27 - 1694 juin 15) page 380 en tête-bêche.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Note": "Liste des pasteurs en page 1.",
+   "Cote de gestion": "RMS 1/128.705",
+   "Nom du fichier": "CH-ACV_RN-EB-126-1.pdf",
+   "Taille du fichier": "299 MiB"
+  },
+  "pdf": "9/4/9/949f1c17f74cdcdfb552bb28df996f0e3464e6430c7e4d85b45c3525226cd35c/CH-ACV_RN-EB-126-1.pdf"
+ },
+ {
+  "slug": "eb-126-2",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/2",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1726-05-05 - 1739-02-01 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volumes en 1 partie\nFormat LxH(cm): 12,6 x 33,5",
+   "Portée et contenu": "Baptêmes (1726 mai 5 - 1739 février 1) pages 1-161.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.705",
+   "Nom du fichier": "CH-ACV_RN-EB-126-2.pdf",
+   "Taille du fichier": "111.8 MiB"
+  },
+  "pdf": "5/d/4/5d4fa93656bc144dfab7ca2ff4190976c4c6dee8dcbcdc3e9cde0402385c0297/CH-ACV_RN-EB-126-2.pdf"
+ },
+ {
+  "slug": "eb-126-3",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/3",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1726-06-23 - 1763-05-12 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 16,5 x 23",
+   "Portée et contenu": "Baptêmes (1739 février 1 - 1763 mai 12) pages 1-501 (pages 141-144 non utilisées);\nBaptêmes hors de la paroisse (1726 juin 23 - 1762 novembre 28) pages I-XIII (514-502) en tête-bêche.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.705",
+   "Nom du fichier": "CH-ACV_RN-EB-126-3.pdf",
+   "Taille du fichier": "311.8 MiB"
+  },
+  "pdf": "a/a/1/aa1cdec75415a7cdcc9f9d0682006545c92c42b98957d825b0214f0f65ced8ee/CH-ACV_RN-EB-126-3.pdf"
+ },
+ {
+  "slug": "eb-126-4",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/4",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1729-06-26 - 1787-01-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 21.5x35x6",
+   "Portée et contenu": "Baptêmes (1763 mai 1 - 1787 janvier 30) pages 1-302;\nBaptêmes hors de la paroisse (1729 juin 26 - 1786 novembre 4) pages I-XXII (324-303) en tête-bêche.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8-9 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Note": "Interfolio p.57 décacheté et laissé à sa place initiale.",
+   "Cote de gestion": "RMS 1/128.705",
+   "Nom du fichier": "CH-ACV_RN-EB-126-4.pdf",
+   "Taille du fichier": "382.8 MiB"
+  },
+  "pdf": "8/6/5/86515e66520d9abc3eb897f2e97603efbebefa62bb18c19bc7e432c24c0f9687/CH-ACV_RN-EB-126-4.pdf"
+ },
+ {
+  "slug": "eb-126-5",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/5",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1774-10-21 - 1800-10-05 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 3 parties\nFormat LxH(cm): 22,9 x 34,8",
+   "Portée et contenu": "Baptêmes (1787 février 18 - 1800 octobre 5) pages 1-251;\nBaptêmes hors de la paroisse (1774 octobre 21 - 1799 octobre 27) pages XVII-XXIII (258-252) en tête-bêche;\nBaptêmes bourgeois forains (1777 novembre 16 - 1790 mars 4) pages 259-274 (I-XVI).",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées.",
+   "Cote de gestion": "RMS 1/128.706",
+   "Nom du fichier": "CH-ACV_RN-EB-126-5.pdf",
+   "Taille du fichier": "322.4 MiB"
+  },
+  "pdf": "7/e/8/7e8c7019bbbdf5427b118c6f07617ae3fc00fdb1f8d615c7daf696a735f15063/CH-ACV_RN-EB-126-5.pdf"
+ },
+ {
+  "slug": "eb-126-6",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/6",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1800-11-02 - 1808-07-07 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 20,7 x 28,6",
+   "Portée et contenu": "Baptêmes (1800 novembre 2 - 1808 juillet 7) pages 1-178.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8-9 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.706",
+   "Nom du fichier": "CH-ACV_RN-EB-126-6.pdf",
+   "Taille du fichier": "125.7 MiB"
+  },
+  "pdf": "8/a/3/8a3df1b2045ac7db5e647dae476173dad85d0a1ef272b80e901a313926284848/CH-ACV_RN-EB-126-6.pdf"
+ },
+ {
+  "slug": "eb-126-7",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/7",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1808-07-14 - 1811-09-14 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 17,5 x 22",
+   "Portée et contenu": "Baptêmes (1808 juillet 14 - 1811 septembre 14) pages 1-184.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8-9 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.706",
+   "Nom du fichier": "CH-ACV_RN-EB-126-7.pdf",
+   "Taille du fichier": "106.5 MiB"
+  },
+  "pdf": "8/0/f/80fa3386c23afbb1e21c9416fdf2505bcd39023409b613efaa5d9beec2465176/CH-ACV_RN-EB-126-7.pdf"
+ },
+ {
+  "slug": "eb-126-8",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/8",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1811-10-27 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 25 x 35,5",
+   "Portée et contenu": "Baptêmes (1811 octobre 27 - 1821 juin 30), pages 1 à 142;\nBaptêmes hors paroisse (1785 avril 14 - 1823 mars 30), pages 144 à 153.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes Eb 126/1-2-3-4-5-6-7-8 (microfilm: RMS 1/128.705 et RMS 1/128.706, numérique: RN-EB-126-1), pages manuscrites, non datées\nRépertoire incorporé des baptêmes Eb 126/8 (microfilm: RMS 1/128.706, numérique RN-ED-126-8), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.706",
+   "Nom du fichier": "CH-ACV_RN-EB-126-8.pdf",
+   "Taille du fichier": "216.6 MiB"
+  },
+  "pdf": "e/8/5/e8590f8363a02cfceb5d4ac4ec5acd0c89910c8850d817d91cf527d0ae18e359/CH-ACV_RN-EB-126-8.pdf"
+ },
+ {
+  "slug": "eb-126-10",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/10",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1705-01-30 - 1821-01-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 21,8 x 33,5 / 28 x 39,8 (répertoire)",
+   "Portée et contenu": "Mariages (1705 janvier 30 - 1821 janvier 30, lacunes pour la période de 1713 à 1717) pages 1-507.\nCopie jusqu'en 1796 d'un original disparu. L'original de 1701 à 1826 avait été emporté par un habitant lors du déménagement précipité des archives dû à l'incendie de l'église. Le répertoire était ensuite resté dans un grenier puis avait été vendu à un brocanteur valaisan. Il a été retrouvé et vendu à la paroisse du Sentier en 2004.",
+   "Instruments de recherche": "Répertoire séparé des mariages Eb 126/10 (microfilm: RMS 1/128.707, numérique: RN-EB-126-10), pages manuscrites, de 1944",
+   "Note": "Série pages blanches, de la page 508 à la fin du registre. Pages A à C, histoire de l'église du Chenit et liste des pasteurs.",
+   "Cote de gestion": "RMS 1/128.707",
+   "Nom du fichier": "CH-ACV_RN-EB-126-10.pdf",
+   "Taille du fichier": "648.7 MiB"
+  },
+  "pdf": "b/6/b/b6b49de8dfcb5285abac928ea854ad034f4105c015ddb49de16153b142fc2280/CH-ACV_RN-EB-126-10.pdf"
+ },
+ {
+  "slug": "eb-126-11",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/11",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1727-03-07 - 1786-01-11 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 1 partie\nFormat LxH(cm): 17,3 x 23,9 / AR1: 27,7 x 39,5 (répertoire)",
+   "Portée et contenu": "Décès (1727 mars 7 - 1786 janvier 11) pages 1-278.",
+   "Instruments de recherche": "Répertoire séparé des décès Eb 126/11-12 (microfilm: RMS 1/128.707, numérique: RN-EB-126-11), pages manuscrites, de 1945",
+   "Cote de gestion": "RMS 1/128.707",
+   "Nom du fichier": "CH-ACV_RN-EB-126-11.pdf",
+   "Taille du fichier": "271.1 MiB"
+  },
+  "pdf": "2/2/1/221ef1d800a87dd63c9cf1075a236a006638496e03f50993a044b17694d5daa8/CH-ACV_RN-EB-126-11.pdf"
+ },
+ {
+  "slug": "eb-126-12",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/12",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1786-01-17 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 26,2 x 39,6",
+   "Portée et contenu": "Décès (1786 janvier 17 - 1821 juin 30) pages 1-162.",
+   "Instruments de recherche": "Répertoire séparé des décès Eb 126/11-12 (microfilm: RMS 1/128.707, numérique: Eb 126-11), pages manuscrites, de 1945",
+   "Note": "Série pages blanches, de la page 163 à l' avant dernière page du registre. Evénements remarquables à la dernière page en tête-bêche.",
+   "Cote de gestion": "RMS 1/128.707",
+   "Nom du fichier": "CH-ACV_RN-EB-126-12.pdf",
+   "Taille du fichier": "242.9 MiB"
+  },
+  "pdf": "b/1/8/b18289aebf2c94261ddace32c25be9ffcb7b29eea805c8c8c8a192e432b8ce90/CH-ACV_RN-EB-126-12.pdf"
+ },
+ {
+  "slug": "eb-126-13",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/13",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1701-03-23 - 1826-03-25 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 2 parties\nFormat LxH(cm): 21,6 x 29,9 (vol.1) / 21,5 x 30 (vol.2)",
+   "Portée et contenu": "Catéchumènes (1701 mars 23 - 1826 mars 25) pages 1-233;\nMariages et annonces de mariages (1704 décembre 7 - 1795 mai 25) pages 1-[244?].\nDécomptes annuels du nombre de baptisés, morts, mariages et annonces de mariages pour les années 1801 à 1805.",
+   "Instruments de recherche": "Sans répertoire correspondant",
+   "Cote de gestion": "RMS 22006.3",
+   "Nom du fichier": "CH-ACV_RN-EB-126-13.pdf",
+   "Taille du fichier": "679.5 MiB"
+  },
+  "pdf": "4/1/6/4169d087c78623d1e28dd9f796b351c968184e3e13b9d002f710871e70275e51/CH-ACV_RN-EB-126-13.pdf"
+ },
+ {
+  "slug": "eb-126-14",
+  "parent": "eb-126-1-14",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 126/14",
+   "Titre": "Paroisse réformée du Sentier",
+   "Date(s)": "1827-03-13 - 1907-03-24 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie\nFormat LxH(cm): 24 x 36,5",
+   "Portée et contenu": "Catéchumènes (1827 avril 13 - 1907 mars 24) pages 1-163.",
+   "Instruments de recherche": "Sans répertoire correspondant",
+   "Cote de gestion": "RMS 22006.3",
+   "Nom du fichier": "CH-ACV_RN-EB-126-14.pdf",
+   "Taille du fichier": "210.6 MiB"
+  },
+  "pdf": "9/1/4/9147616e64fd83acc709cb7548ea9676d8cd0901eb5ca435b2fedfc132336b87/CH-ACV_RN-EB-126-14.pdf"
+ }
+]

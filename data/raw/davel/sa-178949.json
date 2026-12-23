@@ -1,0 +1,163 @@
+[
+ {
+  "slug": "sa-178949",
+  "parent": null,
+  "text": "Ec 126/1-7 Paroisse réformée du Sentier., 1804-1875 (Série)",
+  "children": [
+   "sa-178950",
+   "sa-178951",
+   "sa-178952",
+   "sa-178953",
+   "sa-178954",
+   "sa-178957",
+   "sa-178959"
+  ],
+  "f": {
+   "Ref. code": "Ec 126/1-7",
+   "Title": "Paroisse réformée du Sentier.",
+   "Dates": "1804-1875",
+   "Creation date(s)": "1804 - 1875",
+   "Level": "Série",
+   "Importance matérielle": "7 boîtes",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178949",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178950",
+  "parent": "sa-178949",
+  "text": "Ec 126/1 - Mariages 1812-1834., 1812.01.01-1834.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/1",
+   "Title": "- Mariages 1812-1834.",
+   "Dates": "1812-1834",
+   "Creation date(s)": "1/1/1812 - 12/31/1834",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178950",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178951",
+  "parent": "sa-178949",
+  "text": "Ec 126/2 - Mariages 1835-1851., 1835.01.01-1851.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/2",
+   "Title": "- Mariages 1835-1851.",
+   "Dates": "1835-1851",
+   "Creation date(s)": "1/1/1835 - 12/31/1851",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178951",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178952",
+  "parent": "sa-178949",
+  "text": "Ec 126/3 - Mariages 1852-1862., 1852.01.01-1862.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/3",
+   "Title": "- Mariages 1852-1862.",
+   "Dates": "1852-1862",
+   "Creation date(s)": "1/1/1852 - 12/31/1862",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178952",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178953",
+  "parent": "sa-178949",
+  "text": "Ec 126/4 - Mariages 1863-1874. \\ - Annonces de mariage 1821-1827., 1821.01.01-1874.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/4",
+   "Title": "- Mariages 1863-1874.\n- Annonces de mariage 1821-1827.",
+   "Dates": "1821-1874",
+   "Creation date(s)": "1/1/1821 - 12/31/1874",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178953",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178954",
+  "parent": "sa-178949",
+  "text": "Ec 126/5 - Annonces de mariage 1828-1875. \\ - Naissances 1804-1824., 1804.01.01-1875.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/5",
+   "Title": "- Annonces de mariage 1828-1875.\n- Naissances 1804-1824.",
+   "Dates": "1804-1875",
+   "Creation date(s)": "1/1/1804 - 12/31/1875",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "[annonces de mariage] (Matières\\ Subdivisions\\de forme)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178954",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178957",
+  "parent": "sa-178949",
+  "text": "Ec 126/6 - Naissances 1825-1840., 1825.01.01-1840.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/6",
+   "Title": "- Naissances 1825-1840.",
+   "Dates": "1825-1840",
+   "Creation date(s)": "1/1/1825 - 12/31/1840",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "naissance (Matières\\N)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178957",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-178959",
+  "parent": "sa-178949",
+  "text": "Ec 126/7 - Naissances 1841-1875. \\ - Décès 1821-1874., 1821.01.01-1875.12.31 (Dossier)",
+  "f": {
+   "Ref. code": "Ec 126/7",
+   "Title": "- Naissances 1841-1875.\n- Décès 1821-1874.",
+   "Dates": "1821-1875",
+   "Creation date(s)": "1/1/1821 - 12/31/1875",
+   "Level": "Dossier",
+   "Importance matérielle": "1 boîte",
+   "Access regulations": "Consultation restreinte: voir \"Conditions de consultation\" au niveau du fonds (Ec).",
+   "Language": "Français et autres langues",
+   "Entries": "naissance (Matières\\N)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=178959",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ }
+]

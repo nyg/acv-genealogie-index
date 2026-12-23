@@ -1,0 +1,114 @@
+[
+ {
+  "slug": "eb-73-1-5",
+  "parent": null,
+  "children": [
+   "eb-73-1",
+   "eb-73-2",
+   "eb-73-3",
+   "eb-73-4",
+   "eb-73-5"
+  ],
+  "f": {
+   "Cote": "Eb 73/1-5",
+   "Titre": "Registres de la paroisse réformée du Lieu.",
+   "Date(s)": "1640-08-30 - 1882-12-31 (Création)",
+   "Niveau de description": "Série",
+   "Note": "Paroisse du Lieu :\nParoisse médiévale devenue annexe de L'Abbaye en 1536, séparée en 1612.\nRegistres dès 1640.\nComprend : Le Chenit jusqu'en 1688.\nAnnexe : Les Charbonnières, sauf les décès (à L'Abbaye)."
+  }
+ },
+ {
+  "slug": "eb-73-1",
+  "parent": "eb-73-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 73/1",
+   "Titre": "Paroisse réformée du Lieu",
+   "Date(s)": "1640-08-30 - 1862-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 2 parties\nFormat LxH(cm): 18,5 x 38,6 / 27,5 x 39,5 (répertoire)",
+   "Portée et contenu": "Baptêmes (1640 août 30 - 1770 décembre 31, lacunes pour la période de 1662 à 1682 notamment), pp. 0a-343;\n*- Interfolio p. 257;\nMariages (1652 - 1770 novembre 29, lacunes probables pour la période antérieure à 1702) (en tête-bêche), pp. 400-453;\nListe des pasteurs sur la page de garde.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes et des mariages Eb 73/1 (microfilm: RMS 1/128.696, numérique: RN-EB-73-1), pages manuscrites, non datées",
+   "Note": "Registre établi en 1711, le précédent étant abîmé (plusieurs feuillets déchirés ou même perdus), avec copie dès 1640.",
+   "Cote de gestion": "RMS 1/128.696",
+   "Nom du fichier": "CH-ACV_RN-EB-73-1.pdf",
+   "Taille du fichier": "502.1 MiB"
+  },
+  "pdf": "5/0/6/506c352ac34cadc395895124c8dc8fd9a170d117074fe2c611ab600d977ac155/CH-ACV_RN-EB-73-1.pdf"
+ },
+ {
+  "slug": "eb-73-2",
+  "parent": "eb-73-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 73/2",
+   "Titre": "Paroisse réformée du Lieu",
+   "Date(s)": "1728-03-29 - 1882-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "2 volumes en 2 parties\nFormat LxH(cm): 18,2 x 25 / 27,7 x 39,9 (répertoire)",
+   "Portée et contenu": "Décès (1728 mars 29 - 1821 juin 30) (en tête-bêche), pp. 1-231;\nCatéchumènes (1728 mars 26 - 1882 mai 22 ), pp. 232-535.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes, des mariages et des décès Eb 73/2, Eb 73/3, Eb 73/4 et Eb 73/5 (microfilm: RMS 1/128.696, numérique: RN-EB-73-2), pages manuscrites, non datées\nPas de répertoire pour les catéchumènes.",
+   "Note": "Pour les décès des Charbonnières, voir le registre correspondant de la paroisse de L'Abbaye, Eb 1/3, selon la note du pasteur (Eb 73/2, p. 4 en tête-bêche).",
+   "Cote de gestion": "RMS 1/128.696",
+   "Nom du fichier": "CH-ACV_RN-EB-73-2.pdf",
+   "Taille du fichier": "486.9 MiB"
+  },
+  "pdf": "b/1/d/b1d66a5e10a4dd2f1ad223bde5593e2bcca65a1f0a49d82a11f8e0384f339d2e/CH-ACV_RN-EB-73-2.pdf"
+ },
+ {
+  "slug": "eb-73-3",
+  "parent": "eb-73-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 73/3",
+   "Titre": "Paroisse réformée du Lieu",
+   "Date(s)": "1771-01-01 - 1875-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 2 parties\nFormat LxH(cm): 20,9 x 34",
+   "Portée et contenu": "Baptêmes (1771 janvier 1 - 1803 mai 22), pp. 0-324;\nMariages et Annonces de mariages (1771 janvier 24 - 1803 avril 29) (en tête-bêche), pp. 399-524.\nListe des pasteurs et copies d'instructions sur la tenue des registres.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes, des mariages et des décès Eb 73/2, Eb 73/3, Eb 73/4 et Eb 73/5 (microfilm: RMS 1/128.696, numérique: RN-EB-73-2), pages manuscrites, non datées",
+   "Cote de gestion": "RMS 1/128.697",
+   "Nom du fichier": "CH-ACV_RN-EB-73-3.pdf",
+   "Taille du fichier": "442.3 MiB"
+  },
+  "pdf": "5/6/e/56e1035fdb1d84454d9f29c07849c49b72c752f360bd5f46234242ac46c04f11/CH-ACV_RN-EB-73-3.pdf"
+ },
+ {
+  "slug": "eb-73-4",
+  "parent": "eb-73-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 73/4",
+   "Titre": "Paroisse réformée du Lieu",
+   "Date(s)": "1803-06-26 - 1871-12-31 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volume en 1 partie",
+   "Portée et contenu": "Baptêmes (1803 juin 26 - 1821 juin 30), pp. 0a-117 et 118-122.\nContient: notice météorologique sur janvier-avril 1804 (page de garde); \"précis historique\" sur la paroisse du Lieu (page 118); notice sur \"l'arrivée de débris de l'Armée française au Lieu\" en 1871 (pages 119-122).",
+   "Instruments de recherche": "Répertoire séparé des baptêmes, des mariages et des décès Eb 73/2, Eb 73/3, Eb 73/4 et Eb 73/5 (microfilm: RMS 1/128.696, numérique: RN-EB-73-2), pages manuscrites, non datées",
+   "Note": "Série de pages blanches, de la page 117 à la page 118 (en fin du volume).",
+   "Cote de gestion": "RMS 1/128.697",
+   "Nom du fichier": "CH-ACV_RN-EB-73-4.pdf",
+   "Taille du fichier": "134.6 MiB"
+  },
+  "pdf": "b/2/6/b260b8fb361da9ef561434aaab761d8cecd6b92628a198ac206c12b64b31418e/CH-ACV_RN-EB-73-4.pdf"
+ },
+ {
+  "slug": "eb-73-5",
+  "parent": "eb-73-1-5",
+  "type": "Item",
+  "f": {
+   "Cote": "Eb 73/5",
+   "Titre": "Paroisse réformée du Lieu",
+   "Date(s)": "1803-07-28 - 1821-06-30 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 volumes en 1 partie\nFormat LxH(cm): 23,1 x 35",
+   "Portée et contenu": "Mariages mêlés avec Annonces de mariages (1803 juillet 28 - 1821 juin 30), pp. 0-85.",
+   "Instruments de recherche": "Répertoire séparé des baptêmes, des mariages et des décès Eb 73/2, Eb 73/3, Eb 73/4 et Eb 73/5 (microfilm: RMS 1/128.696, numérique: RN-EB-73-2), pages manuscrites, non datées",
+   "Note": "Dès la page 85, pages blanches jusqu'à la fin du registre.",
+   "Cote de gestion": "RMS 1/128.697",
+   "Nom du fichier": "CH-ACV_RN-EB-73-5.pdf",
+   "Taille du fichier": "88 MiB"
+  },
+  "pdf": "6/e/9/6e99f627c84b63bd312b961387caffd6721f617992e99b9e7944b7ee9316bb97/CH-ACV_RN-EB-73-5.pdf"
+ }
+]
