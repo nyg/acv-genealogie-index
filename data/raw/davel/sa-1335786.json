@@ -1,0 +1,318 @@
+[
+ {
+  "slug": "sa-1335786",
+  "parent": null,
+  "text": "SB 269/52 L'Abbaye (arrondissement de l'état civil), 1876.01.02-1928.12.29 (Sous-fonds)",
+  "children": [
+   "sa-1335787",
+   "sa-1335792",
+   "sa-1335798"
+  ],
+  "f": {
+   "Ref. code": "SB 269/52",
+   "Title": "L'Abbaye (arrondissement de l'état civil)",
+   "Dates": "1876 janvier 02 - 1928 décembre 29",
+   "Creation date(s)": "1/2/1876 - 12/29/1928",
+   "Level": "Sous-fonds",
+   "Importance matérielle": "12 registres",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans, les actes de mariage de plus de 80 ans et les actes de décès de plus de 50 ans sont consultables librement en salle de lecture des ACV.",
+   "Language": "Français",
+   "Notes": "Arrondissement créé le 1er janvier 1876 (Arrêté du 1er décembre 1875). Fusionne par l'arrêté du 5 mai 2004 avec les arrondissements du Chenit et du Lieu pour former l'arrondissement de La Vallée dès le 1er juin 2004, supprimé en 2006 et rattaché à l'office d'état civil du Centre et Nord vaudois en 2006.",
+   "Entries": "état civil (Matières\\E)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335786",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335787",
+  "parent": "sa-1335786",
+  "text": "SB 269/52/1 Registres des naissances, 1876.01.02-1928.12.14 (Série)",
+  "children": [
+   "sa-1335788",
+   "sa-1335789",
+   "sa-1335790",
+   "sa-1335791"
+  ],
+  "f": {
+   "Ref. code": "SB 269/52/1",
+   "Title": "Registres des naissances",
+   "Dates": "1876 janvier 02 - 1928 décembre 14",
+   "Creation date(s)": "1/2/1876 - 12/14/1928",
+   "Level": "Série",
+   "Importance matérielle": "4 registres",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "Entries": "naissance (Matières\\N)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335787",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335788",
+  "parent": "sa-1335787",
+  "text": "SB 269/52/1/1 Registre des naissances, 1876.01.02-1889.02.28 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/1/1",
+   "Title": "Registre des naissances",
+   "Dates": "1876 janvier 02 - 1889 février 28",
+   "Creation date(s)": "1/2/1876 - 2/28/1889",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335788",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335789",
+  "parent": "sa-1335787",
+  "text": "SB 269/52/1/2 Registre des naissances, 1889.03.03-1901.12.01 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/1/2",
+   "Title": "Registre des naissances",
+   "Dates": "1889 mars 03 - 1901 décembre 01",
+   "Creation date(s)": "3/3/1889 - 12/1/1901",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335789",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335790",
+  "parent": "sa-1335787",
+  "text": "SB 269/52/1/3 Registre des naissances, 1902.01.14-1914.07.18 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/1/3",
+   "Title": "Registre des naissances",
+   "Dates": "1902 janvier 14 - 1914 juillet 18",
+   "Creation date(s)": "1/14/1902 - 7/18/1914",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335790",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335791",
+  "parent": "sa-1335787",
+  "text": "SB 269/52/1/4 Registre des naissances, 1914.06.10-1928.12.14 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/1/4",
+   "Title": "Registre des naissances",
+   "Dates": "1914 juin 10 - 1928 décembre 14",
+   "Creation date(s)": "6/10/1914 - 12/14/1928",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de naissance de plus de 110 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335791",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335792",
+  "parent": "sa-1335786",
+  "text": "SB 269/52/2 Registres des mariages, 1876.01.25-1928.12.29 (Série)",
+  "children": [
+   "sa-1335793",
+   "sa-1335794",
+   "sa-1335795",
+   "sa-1335796",
+   "sa-1335797"
+  ],
+  "f": {
+   "Ref. code": "SB 269/52/2",
+   "Title": "Registres des mariages",
+   "Dates": "1876 janvier 25 - 1928 décembre 29",
+   "Creation date(s)": "1/25/1876 - 12/29/1928",
+   "Level": "Série",
+   "Importance matérielle": "5 registres",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "Entries": "mariage (Matières\\M)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335792",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335793",
+  "parent": "sa-1335792",
+  "text": "SB 269/52/2/1 Registre des mariages, 1876.01.25-1891.06.27 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/2/1",
+   "Title": "Registre des mariages",
+   "Dates": "1876 janvier 25 - 1891 juin 27",
+   "Creation date(s)": "1/25/1876 - 6/27/1891",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335793",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335794",
+  "parent": "sa-1335792",
+  "text": "SB 269/52/2/2 Registre des mariages, 1891.07.02-1903.12.31 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/2/2",
+   "Title": "Registre des mariages",
+   "Dates": "1891 juillet 02 - 1903 décembre 31",
+   "Creation date(s)": "7/2/1891 - 12/31/1903",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335794",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335795",
+  "parent": "sa-1335792",
+  "text": "SB 269/52/2/3 Registre des mariages, 1904.01.28-1915.03.11 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/2/3",
+   "Title": "Registre des mariages",
+   "Dates": "1904 janvier 28 - 1915 mars 11",
+   "Creation date(s)": "1/28/1904 - 3/11/1915",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335795",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335796",
+  "parent": "sa-1335792",
+  "text": "SB 269/52/2/4 Registre des mariages, 1915.04.15-1924.12.30 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/2/4",
+   "Title": "Registre des mariages",
+   "Dates": "1915 avril 15 - 1924 décembre 30",
+   "Creation date(s)": "4/15/1915 - 12/30/1924",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335796",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335797",
+  "parent": "sa-1335792",
+  "text": "SB 269/52/2/5 Registre des mariages, 1925.01.10-1928.12.29 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/2/5",
+   "Title": "Registre des mariages",
+   "Dates": "1925 janvier 10 - 1928 décembre 29",
+   "Creation date(s)": "1/10/1925 - 12/29/1928",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de mariage de plus de 80 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335797",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335798",
+  "parent": "sa-1335786",
+  "text": "SB 269/52/3 Registres des décès, 1876.01.04-1928.12.29 (Série)",
+  "children": [
+   "sa-1335799",
+   "sa-1335800",
+   "sa-1335801"
+  ],
+  "f": {
+   "Ref. code": "SB 269/52/3",
+   "Title": "Registres des décès",
+   "Dates": "1876 janvier 04 - 1928 décembre 29",
+   "Creation date(s)": "1/4/1876 - 12/29/1928",
+   "Level": "Série",
+   "Importance matérielle": "3 registres",
+   "Access regulations": "Seuls les actes de décès de plus de 50 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "Entries": "décès (Matières\\D)",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335798",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335799",
+  "parent": "sa-1335798",
+  "text": "SB 269/52/3/1 Registre des décès, 1876.01.04-1894.05.10 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/3/1",
+   "Title": "Registre des décès",
+   "Dates": "1876 janvier 04 - 1894 mai 10",
+   "Creation date(s)": "1/4/1876 - 5/10/1894",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de décès de plus de 50 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335799",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335800",
+  "parent": "sa-1335798",
+  "text": "SB 269/52/3/2 Registre des décès, 1894.05.14-1912.10.04 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/3/2",
+   "Title": "Registre des décès",
+   "Dates": "1894 mai 14 - 1912 octobre 04",
+   "Creation date(s)": "5/14/1894 - 10/4/1912",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de décès de plus de 50 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335800",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ },
+ {
+  "slug": "sa-1335801",
+  "parent": "sa-1335798",
+  "text": "SB 269/52/3/3 Registre des décès, 1912.09.22-1928.12.29 (Pièce)",
+  "f": {
+   "Ref. code": "SB 269/52/3/3",
+   "Title": "Registre des décès",
+   "Dates": "1912 septembre 22 - 1928 décembre 29",
+   "Creation date(s)": "9/22/1912 - 12/29/1928",
+   "Level": "Pièce",
+   "Importance matérielle": "1 registre",
+   "Access regulations": "Seuls les actes de décès de plus de 50 ans sont consultables en salle de lecture des ACV.",
+   "Language": "Français",
+   "URL": "https://davel.vd.ch/detail.aspx?ID=1335801",
+   "Home": "|",
+   "Workbook": "<new workbook>"
+  }
+ }
+]

@@ -1,0 +1,708 @@
+[
+ {
+  "slug": "sb-267-56",
+  "parent": null,
+  "children": [
+   "sb-267-56-1",
+   "sb-267-56-2",
+   "sb-267-56-3",
+   "sb-267-56-4",
+   "sb-267-56-5"
+  ],
+  "f": {
+   "Cote": "SB 267/56",
+   "Titre": "Le Sentier puis Le Chenit (arrondissement de l'état civil)",
+   "Date(s)": "1875 - 2004 (Création)",
+   "Niveau de description": "Sous-fonds",
+   "Étendue matérielle et support": "3 boîtes, 40 registres et 1 classeur",
+   "Unités de description associées": "Pièces justificatives:\nSB 23/519-528\nSB 23/1650-1658\nSB 115/275-280\nSB 115/889-890\nSB 115/1186\nRegistres de publications de promesses de mariage:\nSB 268/56",
+   "Note": "Arrondissement (fraction de la commune du Chenit) crée le 1er janvier 1876 (Arrêté du 1er décembre 1875).\nFusionne par l'arrêté du 18 mai 1942 avec l'arrondissement du Brassus, pour former l'arrondissement du Chenit dès le 1er juin 1942 puis,\npar l'arrêté du 5 mai 2004, avec l'arrondissement de l'Abbaye pour former l'arrondissement de La Vallée dès le 1er juin 2004,\nsupprimé en 2006 et rattaché à l'office d'état civil du Centre et Nord vaudois en 2006.\nComprend:\nLe Chenit\nLe Sentier\nLes Aubert\nLe Solliat\nL'Orient"
+  }
+ },
+ {
+  "slug": "sb-267-56-1",
+  "parent": "sb-267-56",
+  "type": "Series",
+  "children": [
+   "sb-267-56-1-1",
+   "sb-267-56-1-2",
+   "sb-267-56-1-3",
+   "sb-267-56-1-4",
+   "sb-267-56-1-5",
+   "sb-267-56-1-6",
+   "sb-267-56-1-7",
+   "sb-267-56-1-8",
+   "sb-267-56-1-9",
+   "sb-267-56-1-10",
+   "sb-267-56-1-11",
+   "sb-267-56-1-12",
+   "sb-267-56-1-13",
+   "sb-267-56-1-14",
+   "sb-267-56-1-15",
+   "sb-267-56-1-16",
+   "sb-267-56-1-17"
+  ],
+  "f": {
+   "Cote": "SB 267/56/1",
+   "Titre": "Registres des naissances",
+   "Date(s)": "1875 - 2000 (Création)",
+   "Niveau de description": "Série",
+   "Étendue matérielle et support": "16 registres et 1 boîte"
+  }
+ },
+ {
+  "slug": "sb-267-56-2",
+  "parent": "sb-267-56",
+  "type": "Series",
+  "children": [
+   "sb-267-56-2-1",
+   "sb-267-56-2-2",
+   "sb-267-56-2-3",
+   "sb-267-56-2-4",
+   "sb-267-56-2-5",
+   "sb-267-56-2-6",
+   "sb-267-56-2-7",
+   "sb-267-56-2-8",
+   "sb-267-56-2-9",
+   "sb-267-56-2-10",
+   "sb-267-56-2-11",
+   "sb-267-56-2-12"
+  ],
+  "f": {
+   "Cote": "SB 267/56/2",
+   "Titre": "Registres des mariages",
+   "Date(s)": "1876 - 2004 (Création)",
+   "Niveau de description": "Série",
+   "Étendue matérielle et support": "11 registres et 1 boîte"
+  }
+ },
+ {
+  "slug": "sb-267-56-3",
+  "parent": "sb-267-56",
+  "type": "Series",
+  "children": [
+   "sb-267-56-3-1",
+   "sb-267-56-3-2",
+   "sb-267-56-3-3",
+   "sb-267-56-3-4",
+   "sb-267-56-3-5",
+   "sb-267-56-3-6",
+   "sb-267-56-3-7",
+   "sb-267-56-3-8",
+   "sb-267-56-3-9",
+   "sb-267-56-3-10",
+   "sb-267-56-3-11"
+  ],
+  "f": {
+   "Cote": "SB 267/56/3",
+   "Titre": "Registres des décès",
+   "Date(s)": "1876 - 2004 (Création)",
+   "Niveau de description": "Série",
+   "Étendue matérielle et support": "10 registres et 1 boîte"
+  }
+ },
+ {
+  "slug": "sb-267-56-4",
+  "parent": "sb-267-56",
+  "type": "Series",
+  "children": [
+   "sb-267-56-4-1",
+   "sb-267-56-4-2",
+   "sb-267-56-4-3"
+  ],
+  "f": {
+   "Cote": "SB 267/56/4",
+   "Titre": "Registres des reconnaissances d'enfant naturel",
+   "Date(s)": "1933 - 2004 (Création)",
+   "Niveau de description": "Série",
+   "Étendue matérielle et support": "2 registres et 1 classeur"
+  }
+ },
+ {
+  "slug": "sb-267-56-5",
+  "parent": "sb-267-56",
+  "type": "Series",
+  "children": [
+   "sb-267-56-5-1"
+  ],
+  "f": {
+   "Cote": "SB 267/56/5",
+   "Titre": "Registres des légitimations par mariage subséquent des parents",
+   "Date(s)": "1934 - 1977 (Création)",
+   "Niveau de description": "Série",
+   "Étendue matérielle et support": "1 registre"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-1",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/1",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1875 - 1891 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 397 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-1-1.pdf",
+   "Taille du fichier": "58.9 MiB"
+  },
+  "pdf": "c/c/9/cc9c9ec1b11f2f3d06e2fca0dea0928ecb6095efc16c7a34c1c340147046da17/CH-ACV_SB-267-56-1-1.pdf"
+ },
+ {
+  "slug": "sb-267-56-1-2",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/2",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1891 - 1899 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-1-2.pdf",
+   "Taille du fichier": "40.9 MiB"
+  },
+  "pdf": "6/e/4/6e4a95e472125508d759b5e8c48f4328b48821ec70417e84d7e5ab30a1c758e2/CH-ACV_SB-267-56-1-2.pdf"
+ },
+ {
+  "slug": "sb-267-56-1-3",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/3",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1899 - 1905 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-1-3.pdf",
+   "Taille du fichier": "2.9 MiB"
+  },
+  "pdf": "0/f/8/0f82c5ac312e71d838917be3d02255252719c4d6313610dfb1a9c5d855f41f61/CH-ACV_SB-267-56-1-3.pdf"
+ },
+ {
+  "slug": "sb-267-56-1-4",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/4",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1905 - 1911 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-5",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/5",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1911 - 1920 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-6",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/6",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1920 - 1937 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-7",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/7",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1937 - 1945 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-8",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/8",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1945 - 1949 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-9",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/9",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1949 - 1954 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-10",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/10",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1954 - 1959 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-11",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/11",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1960 - 1965 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-12",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/12",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1965 - 1968 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-13",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/13",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1968 - 1971 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-14",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/14",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1971 - 1975 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-15",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/15",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1975 - 1982 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-16",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/16",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1982 - 1994 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 376 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-1-17",
+  "parent": "sb-267-56-1",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/1/17",
+   "Titre": "Registre des naissances",
+   "Date(s)": "1995 - 2000 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 boîte comprenant 1 registre de 260 pages utiles et 1 répertoire",
+   "Portée et contenu": "Registre clos le 1er juillet 2004 (aucune inscription entre 2001 et 2004)."
+  }
+ },
+ {
+  "slug": "sb-267-56-2-1",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/1",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1876 - 1906 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 390 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-2-1.pdf",
+   "Taille du fichier": "57.4 MiB"
+  },
+  "pdf": "f/6/0/f6003155fe2c510ec36f0108270eef37fbd09c24362be63c7fbe33878a913b0c/CH-ACV_SB-267-56-2-1.pdf"
+ },
+ {
+  "slug": "sb-267-56-2-2",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/2",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1906 - 1913 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 124 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-2-2.pdf",
+   "Taille du fichier": "20 MiB"
+  },
+  "pdf": "e/c/e/ece424e34da009e24a3c74e0f73c42930d1919c8b16aad106606e1ea6ade1a5f/CH-ACV_SB-267-56-2-2.pdf"
+ },
+ {
+  "slug": "sb-267-56-2-3",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/3",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1914 - 1926 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-2-3.pdf",
+   "Taille du fichier": "56.8 MiB"
+  },
+  "pdf": "e/6/e/e6ed303ba6761c60fd40415b7fdcc8a3400d62cdb4fb498981a7da346b66409a/CH-ACV_SB-267-56-2-3.pdf"
+ },
+ {
+  "slug": "sb-267-56-2-4",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/4",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1926 - 1928 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 50 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-2-4.pdf",
+   "Taille du fichier": "23.3 MiB"
+  },
+  "pdf": "b/c/5/bc5db1ac34bc1014d4a176411a275494caf1b50af1246913a260bbc33c1c6c74/CH-ACV_SB-267-56-2-4.pdf"
+ },
+ {
+  "slug": "sb-267-56-2-5",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/5",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1929 - 1942 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-2-5.pdf",
+   "Taille du fichier": "3.4 MiB"
+  },
+  "pdf": "c/c/c/ccca6b87ba8f0ac1bf7d722bff1053b2fc59f3e57d559ca1e92a6daea9de6a86/CH-ACV_SB-267-56-2-5.pdf"
+ },
+ {
+  "slug": "sb-267-56-2-6",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/6",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1942 - 1949 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-7",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/7",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1949 - 1956 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-8",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/8",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1956 - 1965 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-9",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/9",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1965 - 1969 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 202 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-10",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/10",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1970 - 1982 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-11",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/11",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1982 - 1997 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 408 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-2-12",
+  "parent": "sb-267-56-2",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/2/12",
+   "Titre": "Registre des mariages",
+   "Date(s)": "1998 - 2004 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 boîte comprenant 1 registre de 158 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-3-1",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/1",
+   "Titre": "Registre des décès",
+   "Date(s)": "1876 - 1898 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 384 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-1.pdf",
+   "Taille du fichier": "50.4 MiB"
+  },
+  "pdf": "2/2/3/2237d8c12e4d56ac97df2c74667417bed1cbfb14d5af5941474ea016715a1704/CH-ACV_SB-267-56-3-1.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-2",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/2",
+   "Titre": "Registre des décès",
+   "Date(s)": "1898 - 1909 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-2.pdf",
+   "Taille du fichier": "32.1 MiB"
+  },
+  "pdf": "7/0/2/702872c9083a54c5752c6efb9267c10d262385a4ad633ae68677116916ab5741/CH-ACV_SB-267-56-3-2.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-3",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/3",
+   "Titre": "Registre des décès",
+   "Date(s)": "1909 - 1923 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 202 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-3.pdf",
+   "Taille du fichier": "32.7 MiB"
+  },
+  "pdf": "d/f/b/dfb977276e94a4e81744f65de44e18268d8d5636a731a6e24ec2f9bb96eb1445/CH-ACV_SB-267-56-3-3.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-4",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/4",
+   "Titre": "Registre des décès",
+   "Date(s)": "1923 - 1943 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-4.pdf",
+   "Taille du fichier": "48 MiB"
+  },
+  "pdf": "c/2/f/c2fa20310a90b338f8905c87f4d5843642bf74d741da330a01f865e3bd110aae/CH-ACV_SB-267-56-3-4.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-5",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/5",
+   "Titre": "Registre des décès",
+   "Date(s)": "1943 - 1954 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-5.pdf",
+   "Taille du fichier": "55.6 MiB"
+  },
+  "pdf": "e/8/e/e8e1c6740903d43130ceb221a746b702595e0a8d229a88f5f4e121b29d1e3318/CH-ACV_SB-267-56-3-5.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-6",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/6",
+   "Titre": "Registre des décès",
+   "Date(s)": "1954 - 1965 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 300 pages utiles et 1 répertoire",
+   "Nom du fichier": "CH-ACV_SB-267-56-3-6.pdf",
+   "Taille du fichier": "21.2 MiB"
+  },
+  "pdf": "5/b/9/5b942bf9756153f07d02ef57c26950458c80f3b5f2ca3b61ef6ae90d7ea9b9d6/CH-ACV_SB-267-56-3-6.pdf"
+ },
+ {
+  "slug": "sb-267-56-3-7",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/7",
+   "Titre": "Registre des décès",
+   "Date(s)": "1965 - 1968 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 100 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-3-8",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/8",
+   "Titre": "Registre des décès",
+   "Date(s)": "1968 - 1975 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 200 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-3-9",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/9",
+   "Titre": "Registre des décès",
+   "Date(s)": "1975 - 1987 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 350 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-3-10",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/10",
+   "Titre": "Registre des décès",
+   "Date(s)": "1987 - 1998 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 304 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-3-11",
+  "parent": "sb-267-56-3",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/3/11",
+   "Titre": "Registre des décès",
+   "Date(s)": "1998 - 2004 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 boîte comprenant 1 registre de 173 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-4-1",
+  "parent": "sb-267-56-4",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/4/1",
+   "Titre": "Registre des reconnaissances d'enfant naturel",
+   "Date(s)": "1933 - 1959 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 8 pages utiles et 1 répertoire",
+   "Portée et contenu": "Registre ouvert le 27 décembre 1928."
+  }
+ },
+ {
+  "slug": "sb-267-56-4-2",
+  "parent": "sb-267-56-4",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/4/2",
+   "Titre": "Registre des reconnaissances d'enfant naturel",
+   "Date(s)": "1960 - 1990 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 100 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-4-3",
+  "parent": "sb-267-56-4",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/4/3",
+   "Titre": "Registre des reconnaissances d'enfant naturel",
+   "Date(s)": "1990 - 2004 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 classeur comprenant 76 pages utiles et 1 répertoire"
+  }
+ },
+ {
+  "slug": "sb-267-56-5-1",
+  "parent": "sb-267-56-5",
+  "type": "Item",
+  "f": {
+   "Cote": "SB 267/56/5/1",
+   "Titre": "Registre des légitimations par mariage subséquent des parents",
+   "Date(s)": "1934 - 1977 (Création)",
+   "Niveau de description": "Pièce",
+   "Étendue matérielle et support": "1 registre comprenant 42 pages utiles et 1 répertoire"
+  }
+ }
+]

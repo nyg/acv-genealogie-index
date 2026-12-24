@@ -21,6 +21,8 @@
  "Bourdonneite (la) (Lausanne)": {"locality": "Bourdonnette (la) (Lausanne)"},
  "Bourgeaud (le) (Carrouge) Mézières": {"locality": "Bourgeaud (le) (Carrouge)", "description": "Mézières [79]"},
  "B re n i e s Moudon": {"locality": "Brenles", "description": "Moudon [88], puis Curtilles [43] en 1337, annexe de Chesalles [24 bis] dès 1840"},
+ "Le Lieu": {"description": "Paroisse médiévale, puis annexe de L'Abbaye [1] (1536-1612); Le Lieu [73] et Le Sentier [126]", "parishes": ["1", "73", "126"]},
+ "Lieu (Le)": {"description": "Paroisse médiévale, puis annexe de L'Abbaye [1] (1536-1612); Le Lieu [73] et Le Sentier [126]"},
  "Brassus (Le) (Le Chenit) Le": {"locality": "Brassus (Le) (Le Chenit)"},
  "Bremblens Lonay": {"locality": "Bremblens", "description": "Lonay [75]"},
  "Brent (Montreux-Châtelard) Annexe": {"locality": "Brent (Montreux-Châtelard)", "description": "Annexe de Montreux [85]"},

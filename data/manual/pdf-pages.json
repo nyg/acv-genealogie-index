@@ -6089,5 +6089,716 @@
       {"pdf": "6-418", "content": "Décès 1840-1856", "pages": "1-383", "anchors": [[3, 8], [5, 10], [15, 20], [23, 30], [33, 40], [43, 50], [51, 60], [61, 70], [71, 80], [91, 100], [101, 110], [109, 120], [119, 130], [127, 140], [137, 150], [145, 160], [155, 170], [165, 180], [173, 190], [183, 200], [191, 210], [201, 220], [219, 240], [229, 250], [247, 270], [257, 280], [267, 290], [275, 300], [285, 310], [295, 320], [303, 330], [313, 340], [321, 350], [331, 360], [349, 380], [359, 390], [367, 400], [377, 410]], "note": "Pages en JPEG 2000. Formulaires vides, sans numéro, reliés entre les pages (PDF 230, 260, 370 et 416 entre autres) : le décalage passe de 5 à 35. Positions exactes aux repères, lus une page sur dix, approchées entre eux. Feuille de garde au PDF 420, carton marbré au PDF 421."},
       {"pdf": "423-474", "content": "Répertoire des décès 1840-1856", "note": "Répertoire séparé."}
     ]
+  },
+  "Eb 1/1": {
+    "pdfPages": 364,
+    "parts": [
+      {"pdf": "8-70", "content": "Baptêmes 1640-1706", "pages": "1-63"},
+      {"pdf": "72-237", "content": "Baptêmes 1640-1706", "pages": "64-229", "note": "PDF 71 : page blanche sans numéro, entre les pp. 63 et 64."},
+      {"pdf": "239-290", "content": "Répertoire des baptêmes 1640-1706"},
+      {"pdf": "297-303", "content": "Mariages 1650-1689, tête-bêche", "pages": "1-7"},
+      {"pdf": "305-307", "content": "Mariages 1650-1689, tête-bêche", "pages": "8-10", "note": "PDF 304 : page blanche sans numéro, entre les pp. 7 et 8."},
+      {"pdf": "309-311", "content": "Mariages 1650-1689, tête-bêche", "pages": "11-13", "note": "PDF 308 : page blanche sans numéro, entre les pp. 10 et 11."},
+      {"pdf": "313-364", "content": "Répertoire des mariages 1650-1689"}
+    ]
+  },
+  "Eb 1/2": {
+    "pdfPages": 457,
+    "parts": [
+      {"pdf": "7-19", "content": "Baptêmes 1696-1768", "pages": "0-12"},
+      {"pdf": "22-99", "content": "Baptêmes 1696-1768", "pages": "13-90", "note": "PDF 20 : p. 12 photographiée une seconde fois avec un billet ; PDF 21 : le billet seul."},
+      {"pdf": "102-122", "content": "Baptêmes 1696-1768", "pages": "91-111", "note": "PDF 100 : p. 90 photographiée une seconde fois avec un billet ; PDF 101 : le billet seul."},
+      {"pdf": "133", "content": "Baptêmes 1696-1768", "pages": "112", "note": "PDF 123-132 : p. 111 photographiée à nouveau (PDF 123 et 131), billets 110a et suivants."},
+      {"pdf": "136-147", "content": "Baptêmes 1696-1768", "pages": "113-124", "note": "PDF 134 : p. 112 photographiée une seconde fois avec un billet ; PDF 135 : le billet seul."},
+      {"pdf": "150-151", "content": "Baptêmes 1696-1768", "pages": "125-126", "note": "PDF 148 : p. 124 photographiée une seconde fois avec un billet ; PDF 149 : le billet seul."},
+      {"pdf": "154-170", "content": "Baptêmes 1696-1768", "pages": "127-143", "note": "PDF 152 : p. 126 photographiée une seconde fois ; PDF 153 : billet."},
+      {"pdf": "173-174", "content": "Baptêmes et naissances 1696-1768", "pages": "144-145", "note": "PDF 171 : p. 143 photographiée une seconde fois avec un billet ; PDF 172 : le billet seul."},
+      {"pdf": "177-183", "content": "Baptêmes et naissances 1696-1768", "pages": "146-152", "note": "PDF 175 : pp. 144-145 photographiées à nouveau avec un billet ; PDF 176 : le billet seul."},
+      {"pdf": "186-192", "content": "Baptêmes et naissances 1696-1768", "pages": "153-159", "note": "PDF 184 : p. 152 photographiée une seconde fois ; PDF 185 : billet."},
+      {"pdf": "209", "content": "Baptêmes et naissances 1696-1768", "pages": "160", "note": "PDF 193 : p. 159 photographiée une seconde fois avec un billet ; PDF 194-208 : billets."},
+      {"pdf": "212", "content": "Baptêmes et naissances 1696-1768", "pages": "161", "note": "PDF 210 : p. 160 photographiée une seconde fois avec un billet ; PDF 211 : le billet seul."},
+      {"pdf": "215-216", "content": "Baptêmes et naissances 1696-1768", "pages": "162-163", "note": "PDF 213 : p. 161 photographiée une seconde fois ; PDF 214 : bande de couleurs."},
+      {"pdf": "219-220", "content": "Baptêmes et naissances 1696-1768", "pages": "164-165", "note": "PDF 217 : p. 163 photographiée une seconde fois avec un billet ; PDF 218 : le billet seul."},
+      {"pdf": "223-231", "content": "Baptêmes et naissances 1696-1768", "pages": "166-174", "note": "PDF 221 : p. 165 photographiée une seconde fois avec un billet ; PDF 222 : le billet seul."},
+      {"pdf": "234", "content": "Baptêmes et naissances 1696-1768", "pages": "175", "note": "PDF 232 : p. 174 photographiée une seconde fois avec un billet ; PDF 233 : le billet seul."},
+      {"pdf": "237-242", "content": "Baptêmes et naissances 1696-1768", "pages": "176-181", "note": "PDF 235 : p. 175 photographiée une seconde fois avec un billet ; PDF 236 : le billet seul."},
+      {"pdf": "245-247", "content": "Baptêmes et naissances 1696-1768", "pages": "182-184", "note": "PDF 243 : p. 181 photographiée une seconde fois ; PDF 244 : billet."},
+      {"pdf": "250-251", "content": "Baptêmes et naissances 1696-1768", "pages": "185-186", "note": "PDF 248 : p. 184 photographiée une seconde fois avec un billet ; PDF 249 : le billet seul."},
+      {"pdf": "254-268", "content": "Baptêmes et naissances 1696-1768", "pages": "187-201", "note": "PDF 252 : p. 186 photographiée une seconde fois ; PDF 253 : billet."},
+      {"pdf": "271-275", "content": "Baptêmes et naissances 1696-1768", "pages": "202-206", "note": "PDF 269-270 : billet « 200a », extrait des baptêmes de l'église allemande de Morat."},
+      {"pdf": "278-279", "content": "Baptêmes et naissances 1696-1768", "pages": "207-208", "note": "PDF 276 : p. 206 photographiée une seconde fois ; PDF 277 : billet."},
+      {"pdf": "282-313", "content": "Baptêmes et naissances 1696-1768", "pages": "209-240", "note": "PDF 280 : p. 208 photographiée une seconde fois ; PDF 281 : billet."},
+      {"pdf": "315-366", "content": "Répertoire des baptêmes 1696-1768"},
+      {"pdf": "371-375", "content": "Mariages 1722-1768, tête-bêche", "pages": "1-5"},
+      {"pdf": "379-402", "content": "Mariages 1722-1768, tête-bêche", "pages": "10-33", "note": "PDF 376-378 : pages blanches. Les pp. 7-8, liste de catéchumènes, sont photographiées à la fin du PDF."},
+      {"pdf": "404-455", "content": "Répertoire des mariages 1722-1768"},
+      {"pdf": "456-457", "content": "Catéchumènes 1722-1725, tête-bêche", "pages": "7-8"}
+    ]
+  },
+  "Eb 1/3": {
+    "pdfPages": 379,
+    "parts": [
+      {"pdf": "6-269", "content": "Décès 1728-1821", "pages": "1-264"},
+      {"pdf": "275-326", "content": "Répertoire des décès 1780-1821"},
+      {"pdf": "328-379", "content": "Répertoire des décès 1728-1779"}
+    ]
+  },
+  "Eb 1/4": {
+    "pdfPages": 394,
+    "parts": [
+      {"pdf": "8-85", "content": "Baptêmes 1768-1784", "pages": "1-78"},
+      {"pdf": "87-191", "content": "Baptêmes 1784-1806", "pages": "79-183", "note": "PDF p. 86 : page 78 bis."},
+      {"pdf": "194-202", "content": "Baptêmes, suite", "pages": "184-192", "note": "Page 183 photographiée une seconde fois PDF p. 192."},
+      {"pdf": "205-284", "content": "Baptêmes, suite, jusqu'en 1821", "pages": "193-272", "note": "Page 192 photographiée une seconde fois PDF p. 203."},
+      {"pdf": "286-337", "content": "Répertoire des baptêmes 1768-1821"},
+      {"pdf": "344-393", "content": "Copie du registre des baptêmes de Genève 1764-1819", "pages": "1-50"}
+    ]
+  },
+  "Eb 1/5": {
+    "pdfPages": 289,
+    "parts": [
+      {"pdf": "5-76", "content": "Mariages 1768-1821", "pages": "0-71"},
+      {"pdf": "78-129", "content": "Répertoire des mariages 1768-1821"},
+      {"pdf": "132-235", "content": "Mariages bénis ailleurs 1769-1821", "pages": "1-104"},
+      {"pdf": "238-289", "content": "Répertoire des promesses de mariage 1769-1821"}
+    ]
+  },
+  "Eb 1/6": {
+    "pdfPages": 119,
+    "parts": [
+      {"pdf": "6-96", "content": "Baptêmes 1799-1817", "pages": "1-91"},
+      {"pdf": "103-116", "content": "Baptêmes enregistrés en dehors de la paroisse 1730-1814", "pages": "1-14"}
+    ]
+  },
+  "Ed 1/1": {
+    "pdfPages": 505,
+    "parts": [
+      {"pdf": "6-12", "content": "Naissances et baptêmes 1821", "pages": "1-7"},
+      {"pdf": "16-32", "content": "Naissances et baptêmes 1822", "pages": "7-23", "note": "Deux pages portent le numéro 7 (PDF p. 12 et 16)."},
+      {"pdf": "36-52", "content": "Naissances et baptêmes 1823", "pages": "24-40"},
+      {"pdf": "56-69", "content": "Naissances et baptêmes, suite", "pages": "41-54"},
+      {"pdf": "72-81", "content": "Naissances et baptêmes, suite", "pages": "55-64"},
+      {"pdf": "84-91", "content": "Naissances et baptêmes, suite", "pages": "65-72"},
+      {"pdf": "94-104", "content": "Naissances et baptêmes, suite", "pages": "73-83", "note": "PDF p. 105 : formulaire vierge non numéroté."},
+      {"pdf": "108-119", "content": "Naissances et baptêmes, suite", "pages": "84-95"},
+      {"pdf": "122-131", "content": "Naissances et baptêmes, suite", "pages": "96-105"},
+      {"pdf": "134-141", "content": "Naissances et baptêmes, suite", "pages": "106-113"},
+      {"pdf": "144", "content": "Naissances et baptêmes, suite", "pages": "114", "note": "PDF p. 145 : formulaire non numéroté."},
+      {"pdf": "146-159", "content": "Naissances et baptêmes, suite", "pages": "115-128"},
+      {"pdf": "162-171", "content": "Naissances et baptêmes, suite", "pages": "129-138"},
+      {"pdf": "174-183", "content": "Naissances et baptêmes, suite", "pages": "139-148"},
+      {"pdf": "186-193", "content": "Naissances et baptêmes, suite", "pages": "149-156"},
+      {"pdf": "196-211", "content": "Naissances et baptêmes, suite", "pages": "157-172"},
+      {"pdf": "214-227", "content": "Naissances et baptêmes, suite", "pages": "172-185", "note": "Deux pages portent le numéro 172 (PDF p. 211 et 214)."},
+      {"pdf": "230-239", "content": "Naissances et baptêmes, suite", "pages": "186-195"},
+      {"pdf": "242-253", "content": "Naissances et baptêmes, suite", "pages": "196-207"},
+      {"pdf": "256-267", "content": "Naissances et baptêmes, suite", "pages": "208-219"},
+      {"pdf": "270-281", "content": "Naissances et baptêmes, suite", "pages": "220-231"},
+      {"pdf": "284-291", "content": "Naissances et baptêmes, suite", "pages": "232-239"},
+      {"pdf": "294-307", "content": "Naissances et baptêmes, suite", "pages": "240-253"},
+      {"pdf": "310-321", "content": "Naissances et baptêmes, suite", "pages": "254-265"},
+      {"pdf": "324-333", "content": "Naissances et baptêmes, suite", "pages": "266-275"},
+      {"pdf": "336-347", "content": "Naissances et baptêmes, suite", "pages": "276-287"},
+      {"pdf": "350-359", "content": "Naissances et baptêmes, suite", "pages": "288-297"},
+      {"pdf": "362-371", "content": "Naissances et baptêmes, suite", "pages": "298-307"},
+      {"pdf": "374-385", "content": "Naissances et baptêmes, suite", "pages": "308-319"},
+      {"pdf": "388-395", "content": "Naissances et baptêmes, suite", "pages": "320-327"},
+      {"pdf": "398-409", "content": "Naissances et baptêmes, suite", "pages": "328-339"},
+      {"pdf": "412-423", "content": "Naissances et baptêmes, suite", "pages": "340-351"},
+      {"pdf": "426-441", "content": "Naissances et baptêmes, suite", "pages": "352-367"},
+      {"pdf": "444-452", "content": "Naissances et baptêmes, jusqu'en 1853", "pages": "368-376"},
+      {"pdf": "456-503", "content": "Répertoire des naissances et baptêmes 1821-1853"}
+    ]
+  },
+  "Ed 1/2": {
+    "pdfPages": 365,
+    "parts": [
+      {"pdf": "8-315", "content": "Naissances et baptêmes 1853-1875", "pages": "1-308"},
+      {"pdf": "318-363", "content": "Répertoire des naissances et baptêmes 1853-1875"}
+    ]
+  },
+  "Ed 1/3": {
+    "pdfPages": 505,
+    "parts": [
+      {"pdf": "8-448", "content": "Mariages 1821-1857", "pages": "1-362", "anchors": [[3, 12], [5, 14], [7, 18], [9, 20], [16, 30], [22, 42], [28, 50], [35, 60], [43, 70], [51, 80], [61, 90], [69, 100], [77, 110], [85, 120], [93, 130], [101, 140], [111, 150], [119, 160], [129, 172], [137, 180], [145, 190], [153, 200], [161, 212], [166, 217], [167, 220], [173, 230], [181, 238], [184, 242], [186, 244], [190, 250], [200, 260], [205, 268], [207, 270], [217, 280], [225, 290], [233, 300], [241, 310], [249, 320], [259, 330], [267, 340], [277, 350], [285, 360], [293, 370], [303, 380], [304, 382], [310, 388], [312, 392], [320, 400], [328, 410], [338, 420], [340, 422], [346, 430], [356, 442], [359, 445]], "note": "Feuillets blancs ou formulaires vierges non numérotés à chaque changement d'année."},
+      {"pdf": "454-505", "content": "Répertoire des mariages 1821-1857"}
+    ]
+  },
+  "Ed 1/4": {
+    "pdfPages": 276,
+    "parts": [
+      {"pdf": "6-217", "content": "Mariages 1857-1875", "pages": "1-212"},
+      {"pdf": "225-276", "content": "Répertoire des mariages 1857-1875"}
+    ]
+  },
+  "Ed 1/5": {
+    "pdfPages": 460,
+    "parts": [
+      {"pdf": "8-10", "content": "Décès 1821", "pages": "1-3"},
+      {"pdf": "16-31", "content": "Décès 1822-1823", "pages": "4-19", "note": "PDF p. 12-15 : formulaires vierges."},
+      {"pdf": "32", "content": "Décès 1824", "pages": "26", "note": "Page reliée avant la page 20."},
+      {"pdf": "34-39", "content": "Décès 1824", "pages": "20-25"},
+      {"pdf": "40-45", "content": "Décès 1825", "pages": "27-32"},
+      {"pdf": "48", "content": "Décès 1826", "pages": "37", "note": "Page reliée avant la page 33."},
+      {"pdf": "52-55", "content": "Décès 1826", "pages": "33-36"},
+      {"pdf": "56-69", "content": "Décès, suite", "pages": "38-51"},
+      {"pdf": "72-78", "content": "Décès, suite, jusqu'en 1829", "pages": "52-58"},
+      {"pdf": "80-85", "content": "Décès 1830", "pages": "59-64"},
+      {"pdf": "88-125", "content": "Décès 1831-1835", "pages": "65-102"},
+      {"pdf": "128", "content": "Décès, suite", "pages": "103", "note": "PDF p. 129 : la même page avec un billet."},
+      {"pdf": "130-202", "content": "Décès, suite, à partir de 1836", "pages": "104-176"},
+      {"pdf": "205-406", "content": "Décès, suite, jusqu'en 1870", "pages": "176-377", "note": "Deux pages portent le numéro 176 (PDF p. 202 et 205)."},
+      {"pdf": "411-460", "content": "Répertoire des décès 1821-1870"}
+    ]
+  },
+  "Ed 1/6": {
+    "pdfPages": 110,
+    "parts": [
+      {"pdf": "6-52", "content": "Décès 1870-1875", "pages": "1-47"},
+      {"pdf": "59-110", "content": "Répertoire des décès 1870-1875"}
+    ]
+  },
+  "Ed 1/7": {
+    "pdfPages": 454,
+    "parts": [
+      {"pdf": "6-76", "content": "Annonces de mariage 1821-1826", "pages": "1-71"},
+      {"pdf": "77-116", "content": "Annonces de mariage 1826-1829", "pages": "71-110", "note": "Deux pages portent le numéro 71 (PDF p. 76 et 77)."},
+      {"pdf": "117-200", "content": "Annonces de mariage, suite, à partir de 1829", "pages": "211-294", "note": "La numérotation passe de 110 à 211."},
+      {"pdf": "201-246", "content": "Annonces de mariage, suite", "pages": "297-342", "note": "La numérotation passe de 294 à 297."},
+      {"pdf": "249-265", "content": "Annonces de mariage, suite", "pages": "343-359", "note": "PDF p. 247-248 : pages 341 bis et 342 bis."},
+      {"pdf": "266", "content": "Annonces de mariage, suite", "pages": "359", "note": "Deux pages portent le numéro 359 (PDF p. 265 et 266)."},
+      {"pdf": "267-377", "content": "Annonces de mariage, suite, jusqu'en 1852", "pages": "361-471", "note": "La numérotation passe de 359 à 361."},
+      {"pdf": "381-454", "content": "Répertoire des annonces de mariage 1821-1852"}
+    ]
+  },
+  "Ed 1/8": {
+    "pdfPages": 266,
+    "parts": [
+      {"pdf": "3-216", "content": "Annonces de mariage 1852-1868", "pages": "1-214"},
+      {"pdf": "217-265", "content": "Répertoire des annonces de mariage 1852-1868"}
+    ]
+  },
+  "Ed 1/9": {
+    "pdfPages": 203,
+    "parts": [
+      {"pdf": "4-153", "content": "Annonces de mariage 1868-1882", "pages": "1-150"},
+      {"pdf": "157-203", "content": "Répertoire des annonces de mariage 1868-1882"}
+    ]
+  },
+  "Eb 73/1": {
+    "pdfPages": 482,
+    "parts": [
+      {"pdf": "6-58", "content": "Baptêmes 1640-1682", "pages": "1-53"},
+      {"pdf": "59-345", "content": "Baptêmes, suite, jusqu'en 1770", "pages": "56-342", "note": "La numérotation passe de 53 à 56."},
+      {"pdf": "348-386", "content": "Répertoire des baptêmes 1640-1770"},
+      {"pdf": "391-444", "content": "Mariages 1652-1770", "pages": "400-453"},
+      {"pdf": "446-482", "content": "Répertoire des mariages 1652-1770"}
+    ]
+  },
+  "Eb 73/2": {
+    "pdfPages": 674,
+    "parts": [
+      {"pdf": "12-242", "content": "Décès 1728-1821", "pages": "1-231"},
+      {"pdf": "244-262", "content": "Répertoire des baptêmes 1771-1803 (Eb 73/3)"},
+      {"pdf": "273-576", "content": "Catéchumènes 1728-1882", "pages": "232-535"},
+      {"pdf": "578-606", "content": "Répertoire des mariages 1771-1803 (Eb 73/3)"},
+      {"pdf": "607-614", "content": "Répertoire des baptêmes 1803-1821 (Eb 73/4)"},
+      {"pdf": "615-642", "content": "Répertoire des mariages 1803-1821 (Eb 73/5)"},
+      {"pdf": "643-669", "content": "Répertoire des décès 1728-1821 (Eb 73/2)"}
+    ]
+  },
+  "Eb 73/3": {
+    "pdfPages": 457,
+    "parts": [
+      {"pdf": "6-329", "content": "Baptêmes 1771-1803", "pages": "1-324", "note": "Répertoire des baptêmes : PDF d'Eb 73/2, p. 244-262."},
+      {"pdf": "334-457", "content": "Mariages et annonces de mariage 1771-1803", "pages": "401-524", "note": "Répertoire des mariages : PDF d'Eb 73/2, p. 578-606."}
+    ]
+  },
+  "Eb 73/4": {
+    "pdfPages": 130,
+    "parts": [
+      {"pdf": "6-122", "content": "Baptêmes 1803-1821", "pages": "1-117", "note": "Répertoire des baptêmes : PDF d'Eb 73/2, p. 607-614."},
+      {"pdf": "123-127", "content": "Précis historique du ministère évangélique", "pages": "118-122"}
+    ]
+  },
+  "Eb 73/5": {
+    "pdfPages": 93,
+    "parts": [
+      {"pdf": "6-90", "content": "Mariages et annonces de mariage 1803-1821", "pages": "1-85", "note": "Répertoire des mariages : PDF d'Eb 73/2, p. 615-642."}
+    ]
+  },
+  "Ed 73/1": {
+    "pdfPages": 506,
+    "parts": [
+      {"pdf": "6-12", "content": "Naissances et baptêmes 1821", "pages": "1-7"},
+      {"pdf": "16-32", "content": "Naissances et baptêmes 1822", "pages": "8-24"},
+      {"pdf": "36-55", "content": "Naissances et baptêmes 1823", "pages": "25-44"},
+      {"pdf": "58-72", "content": "Naissances et baptêmes 1824", "pages": "45-59"},
+      {"pdf": "76-85", "content": "Naissances et baptêmes 1825", "pages": "60-69"},
+      {"pdf": "88-89", "content": "Naissances et baptêmes 1825", "pages": "70-71"},
+      {"pdf": "92-116", "content": "Naissances et baptêmes 1826", "pages": "72-96"},
+      {"pdf": "120-134", "content": "Naissances et baptêmes 1827", "pages": "97-111"},
+      {"pdf": "139-155", "content": "Naissances et baptêmes 1828", "pages": "112-128", "note": "PDF p. 138 : page 111 bis."},
+      {"pdf": "159-174", "content": "Naissances et baptêmes 1829", "pages": "129-144", "note": "PDF p. 158 : page 128 bis."},
+      {"pdf": "178-198", "content": "Naissances et baptêmes 1830", "pages": "145-165"},
+      {"pdf": "202-215", "content": "Naissances et baptêmes 1831", "pages": "166-179"},
+      {"pdf": "218-227", "content": "Naissances et baptêmes, suite", "pages": "180-189"},
+      {"pdf": "230-241", "content": "Naissances et baptêmes, suite", "pages": "190-201"},
+      {"pdf": "244-253", "content": "Naissances et baptêmes 1834", "pages": "202-211"},
+      {"pdf": "256-265", "content": "Naissances et baptêmes 1835", "pages": "212-221"},
+      {"pdf": "269-279", "content": "Naissances et baptêmes 1836", "pages": "222-232", "note": "PDF p. 268 : page 221 bis."},
+      {"pdf": "283-289", "content": "Naissances et baptêmes 1837", "pages": "233-239", "note": "PDF p. 282 : page 232 bis."},
+      {"pdf": "292-301", "content": "Naissances et baptêmes 1838", "pages": "240-249"},
+      {"pdf": "304-313", "content": "Naissances et baptêmes 1839", "pages": "250-259"},
+      {"pdf": "316-327", "content": "Naissances et baptêmes 1840", "pages": "260-271"},
+      {"pdf": "330-337", "content": "Naissances et baptêmes 1841", "pages": "272-279"},
+      {"pdf": "340-343", "content": "Naissances et baptêmes 1841-1842", "pages": "280-283"},
+      {"pdf": "346-353", "content": "Naissances et baptêmes 1842", "pages": "284-291", "note": "Page 283 photographiée une seconde fois PDF p. 344."},
+      {"pdf": "356-367", "content": "Naissances et baptêmes 1843", "pages": "292-303"},
+      {"pdf": "370-377", "content": "Naissances et baptêmes, suite", "pages": "304-311"},
+      {"pdf": "380-391", "content": "Naissances et baptêmes 1845", "pages": "312-323"},
+      {"pdf": "394-401", "content": "Naissances et baptêmes, suite", "pages": "324-331"},
+      {"pdf": "404-409", "content": "Naissances et baptêmes 1847", "pages": "332-337"},
+      {"pdf": "412-421", "content": "Naissances et baptêmes, suite", "pages": "338-347"},
+      {"pdf": "424-431", "content": "Naissances et baptêmes 1849", "pages": "348-355"},
+      {"pdf": "434-441", "content": "Naissances et baptêmes 1850", "pages": "356-363"},
+      {"pdf": "444-450", "content": "Naissances et baptêmes 1851", "pages": "364-370"},
+      {"pdf": "455-506", "content": "Répertoire des naissances et baptêmes 1821-1851"}
+    ]
+  },
+  "Ed 73/2": {
+    "pdfPages": 359,
+    "parts": [
+      {"pdf": "10-305", "content": "Naissances et baptêmes 1851-1875", "pages": "1-296"},
+      {"pdf": "310-357", "content": "Répertoire des naissances et baptêmes 1851-1875"}
+    ]
+  },
+  "Ed 73/3": {
+    "pdfPages": 394,
+    "parts": [
+      {"pdf": "8-12", "content": "Mariages 1821-1822", "pages": "1-5"},
+      {"pdf": "15-20", "content": "Mariages 1822", "pages": "6-11", "note": "PDF p. 14 : page 5 bis."},
+      {"pdf": "23-28", "content": "Mariages 1823-1824", "pages": "12-17", "note": "PDF p. 22 : page 11 bis."},
+      {"pdf": "30-34", "content": "Mariages, suite", "pages": "18-22"},
+      {"pdf": "36", "content": "Mariages, suite", "pages": "23"},
+      {"pdf": "38-46", "content": "Mariages, suite", "pages": "24-32"},
+      {"pdf": "48", "content": "Mariages, suite", "pages": "33"},
+      {"pdf": "50-101", "content": "Mariages 1828-1833", "pages": "34-85"},
+      {"pdf": "104-106", "content": "Mariages 1834", "pages": "86-88"},
+      {"pdf": "108-112", "content": "Mariages 1834-1835", "pages": "89-93"},
+      {"pdf": "116-120", "content": "Mariages 1836", "pages": "94-98"},
+      {"pdf": "122-177", "content": "Mariages 1836-1844", "pages": "99-154"},
+      {"pdf": "180-189", "content": "Mariages 1844-1845", "pages": "155-164"},
+      {"pdf": "192-336", "content": "Mariages, suite, jusqu'en 1875", "pages": "165-309"},
+      {"pdf": "343-394", "content": "Répertoire des mariages 1821-1875"}
+    ]
+  },
+  "Ed 73/4": {
+    "pdfPages": 496,
+    "parts": [
+      {"pdf": "10-11", "content": "Décès 1821", "pages": "1-2"},
+      {"pdf": "12-20", "content": "Décès 1822-1823", "pages": "2-10", "note": "Deux pages portent le numéro 2 (PDF p. 11 et 12)."},
+      {"pdf": "22-34", "content": "Décès 1824-1826", "pages": "11-23"},
+      {"pdf": "39-53", "content": "Décès, suite, jusqu'en 1829", "pages": "24-38", "note": "PDF p. 36 et 38 : pages 23 bis et 23 ter."},
+      {"pdf": "54-60", "content": "Décès, suite", "pages": "38-44", "note": "Deux pages portent le numéro 38 (PDF p. 53 et 54)."},
+      {"pdf": "62-85", "content": "Décès 1831-1834", "pages": "45-68"},
+      {"pdf": "86-91", "content": "Décès 1835", "pages": "68-73", "note": "Deux pages portent le numéro 68 (PDF p. 85 et 86)."},
+      {"pdf": "94-101", "content": "Décès 1836", "pages": "74-81"},
+      {"pdf": "102-107", "content": "Décès 1837", "pages": "81-86", "note": "Deux pages portent le numéro 81 (PDF p. 101 et 102)."},
+      {"pdf": "110-380", "content": "Décès 1838-1875", "pages": "87-357"},
+      {"pdf": "395-496", "content": "Répertoire des décès 1821-1875"}
+    ]
+  },
+  "Ed 73/5": {
+    "pdfPages": 351,
+    "parts": [
+      {"pdf": "6-18", "content": "Annonces de mariage 1821-1822", "pages": "1-13"},
+      {"pdf": "19-318", "content": "Annonces de mariage, suite, jusqu'en 1855", "pages": "13-312", "note": "Deux pages portent le numéro 13 (PDF p. 18 et 19)."},
+      {"pdf": "322-351", "content": "Répertoire des annonces de mariage 1821-1855"}
+    ]
+  },
+  "Ed 73/6": {
+    "pdfPages": 277,
+    "parts": [
+      {"pdf": "6-259", "content": "Annonces de mariage 1856-1872", "pages": "1-254"},
+      {"pdf": "262-277", "content": "Répertoire des annonces de mariage 1856-1872"}
+    ]
+  },
+  "Eb 126/1": {
+    "pdfPages": 498,
+    "parts": [
+      {"pdf": "6-382", "content": "Baptêmes 1688-1726", "pages": "1-377", "note": "PDF p. 383 : page 378, un baptême illégitime de 1711. Répertoire : PDF p. 389-406."},
+      {"pdf": "383", "content": "Baptême de 1711", "pages": "378"},
+      {"pdf": "389-406", "content": "Répertoire des baptêmes 1688-1726 (Eb 126/1)"},
+      {"pdf": "407-414", "content": "Répertoire des baptêmes 1726-1739 (Eb 126/2)"},
+      {"pdf": "415-430", "content": "Répertoire des baptêmes 1739-1763 (Eb 126/3)"},
+      {"pdf": "431-451", "content": "Répertoire des baptêmes 1763-1787 (Eb 126/4)"},
+      {"pdf": "452-465", "content": "Répertoire des baptêmes 1787-1800 (Eb 126/5)"},
+      {"pdf": "466-472", "content": "Répertoire des baptêmes 1800-1808 (Eb 126/6)"},
+      {"pdf": "473-476", "content": "Répertoire des baptêmes 1808-1811 (Eb 126/7)"},
+      {"pdf": "477-486", "content": "Répertoire des baptêmes 1811-1821 (Eb 126/8)"},
+      {"pdf": "497", "content": "Mariages 1694", "pages": "380", "note": "Partie tête-bêche ; deux mariages."}
+    ]
+  },
+  "Eb 126/10": {
+    "pdfPages": 646,
+    "parts": [
+      {"pdf": "7-9", "content": "Histoire de l'église du Chenit et liste des pasteurs"},
+      {"pdf": "10-22", "content": "Mariages 1705 et suivants", "pages": "1-13", "note": "PDF p. 23 : page 13 photographiée une seconde fois."},
+      {"pdf": "25-518", "content": "Mariages, suite, jusqu'en 1821", "pages": "14-507"},
+      {"pdf": "527-581", "content": "Répertoire des mariages 1705-1821 : hommes"},
+      {"pdf": "582-642", "content": "Répertoire des mariages 1705-1821 : femmes"}
+    ]
+  },
+  "Eb 126/11": {
+    "pdfPages": 364,
+    "parts": [
+      {"pdf": "6-283", "content": "Décès 1727-1786", "pages": "1-278"},
+      {"pdf": "293-327", "content": "Répertoire des décès 1727-1786 (Eb 126/11)"},
+      {"pdf": "328-357", "content": "Répertoire des décès 1786-1821 (Eb 126/12)"}
+    ]
+  },
+  "Eb 126/12": {
+    "pdfPages": 171,
+    "parts": [
+      {"pdf": "4-61", "content": "Décès 1786 et suivants", "pages": "1-58", "note": "PDF p. 62 et 63 : papillon. Répertoire des décès : PDF d'Eb 126/11, p. 328-357."},
+      {"pdf": "64-167", "content": "Décès, suite, jusqu'en 1821", "pages": "59-162"},
+      {"pdf": "168", "content": "Événements remarquables, dès 1804"}
+    ]
+  },
+  "Eb 126/13": {
+    "pdfPages": 962,
+    "parts": [
+      {"pdf": "16-460", "content": "Catéchumènes 1701-1823", "pages": "1-223", "anchors": [[33, 80], [113, 240], [153, 320], [173, 360], [193, 400], [213, 440]], "note": "Photocopies reliées : chaque page du registre est suivie d'un verso blanc, donc PDF = 2 × page + 14."},
+      {"pdf": "475-489", "content": "Catéchumènes 1824-1826", "pages": "224-231", "anchors": [[225, 477], [228, 483], [229, 485]], "note": "Volume II des photocopies ; versos blancs."},
+      {"pdf": "493-947", "content": "Mariages et annonces de mariages 1704-1795", "note": "Pages sans numéro (les nombres en marge numérotent les actes), dans l'ordre des dates, chacune suivie d'un verso blanc. Repères : 1712 PDF p. 521, 1747 p. 601, 1766 p. 701, 1782 p. 801, 1795 p. 943."},
+      {"pdf": "949-951", "content": "Décomptes annuels des baptêmes, décès, mariages et annonces 1801-1805"}
+    ]
+  },
+  "Eb 126/14": {
+    "pdfPages": 175,
+    "parts": [
+      {"pdf": "6-34", "content": "Catéchumènes 1827-1846", "pages": "1-29", "note": "PDF p. 35-38 : pages sans numéro (tableaux sur deux images), à la place des pages 30 et 31."},
+      {"pdf": "39-170", "content": "Catéchumènes 1846-1907", "pages": "32-163"}
+    ]
+  },
+  "Eb 126/2": {
+    "pdfPages": 174,
+    "parts": [
+      {"pdf": "8-24", "content": "Baptêmes 1726-1727", "pages": "1-17", "note": "PDF p. 25 : page 17 photographiée une seconde fois ; PDF p. 26 : papillon. Répertoire des baptêmes : PDF d'Eb 126/1, p. 407-414."},
+      {"pdf": "27-56", "content": "Baptêmes, suite, jusqu'en 1730", "pages": "18-47"},
+      {"pdf": "57-171", "content": "Baptêmes 1730-1739", "pages": "47-161", "note": "Page 47 photographiée deux fois (PDF p. 56 et 57)."}
+    ]
+  },
+  "Eb 126/3": {
+    "pdfPages": 519,
+    "parts": [
+      {"pdf": "4-143", "content": "Baptêmes 1739-1748", "pages": "1-140", "note": "Les numéros 141 à 144 n'existent pas. Répertoire des baptêmes : PDF d'Eb 126/1, p. 415-430."},
+      {"pdf": "144-404", "content": "Baptêmes 1748-1759", "pages": "145-405"},
+      {"pdf": "405-410", "content": "Baptêmes 1759", "pages": "405-410", "note": "Page 405 photographiée deux fois (PDF p. 404 et 405)."},
+      {"pdf": "411-462", "content": "Baptêmes 1759-1761", "pages": "410-461", "note": "Page 410 photographiée deux fois (PDF p. 410 et 411)."},
+      {"pdf": "463-492", "content": "Baptêmes 1761-1763", "pages": "461-490", "note": "Page 461 photographiée deux fois (PDF p. 462 et 463)."},
+      {"pdf": "493-504", "content": "Baptêmes 1763", "pages": "490-501", "note": "Page 490 photographiée deux fois (PDF p. 492 et 493)."},
+      {"pdf": "507-519", "content": "Baptêmes hors de la paroisse 1726-1762", "pages": "1-13", "roman": true, "note": "Partie tête-bêche ; ces pages portent aussi les numéros 514 à 502."}
+    ]
+  },
+  "Eb 126/4": {
+    "pdfPages": 346,
+    "parts": [
+      {"pdf": "8-21", "content": "Baptêmes 1763-1764", "pages": "1-14", "note": "Répertoire des baptêmes : PDF d'Eb 126/1, p. 431-451."},
+      {"pdf": "22-32", "content": "Baptêmes, suite", "pages": "14-24", "note": "Page 14 photographiée deux fois (PDF p. 21 et 22)."},
+      {"pdf": "33-42", "content": "Baptêmes, suite, jusqu'en 1766", "pages": "24-33", "note": "Page 24 photographiée deux fois (PDF p. 32 et 33)."},
+      {"pdf": "43-46", "content": "Baptêmes 1766", "pages": "32-35", "note": "Pages 32 et 33 photographiées deux fois (PDF p. 41-42 et 43-44)."},
+      {"pdf": "47-56", "content": "Baptêmes, suite", "pages": "35-44", "note": "Page 35 photographiée deux fois (PDF p. 46 et 47). PDF p. 57 : papillon."},
+      {"pdf": "58-65", "content": "Baptêmes, suite, jusqu'en 1767", "pages": "45-52", "note": "PDF p. 66 : papillon de 1767."},
+      {"pdf": "67-71", "content": "Baptêmes, suite", "pages": "53-57"},
+      {"pdf": "72-89", "content": "Baptêmes, suite, jusqu'en 1769", "pages": "57-74", "note": "Page 57 photographiée deux fois (PDF p. 71 et 72). PDF p. 90 : papillon."},
+      {"pdf": "91-135", "content": "Baptêmes 1769-1772", "pages": "75-119", "note": "PDF p. 136 : papillon."},
+      {"pdf": "137-195", "content": "Baptêmes 1772-1778", "pages": "120-178"},
+      {"pdf": "196-320", "content": "Baptêmes 1778-1787", "pages": "178-302", "note": "Page 178 photographiée deux fois (PDF p. 195 et 196)."},
+      {"pdf": "325-346", "content": "Baptêmes hors de la paroisse 1729-1786", "pages": "1-22", "roman": true, "note": "Partie tête-bêche ; ces pages portent aussi les numéros 324 à 303."}
+    ]
+  },
+  "Eb 126/5": {
+    "pdfPages": 297,
+    "parts": [
+      {"pdf": "6-9", "content": "Baptêmes 1787", "note": "Pages 1 A, 1 B, 1 C (ou 1 D) et 1 E ; PDF p. 10 : page 1 F. Répertoire des baptêmes : PDF d'Eb 126/1, p. 452-465."},
+      {"pdf": "10-68", "content": "Baptêmes, suite, jusqu'en 1790", "pages": "1-59", "note": "PDF p. 69 et 70 : papillon."},
+      {"pdf": "71-113", "content": "Baptêmes 1791 et suivants", "pages": "60-102", "note": "PDF p. 114 et 115 : papillon."},
+      {"pdf": "116-255", "content": "Baptêmes, suite", "pages": "103-242", "note": "PDF p. 256 : page 242 photographiée une seconde fois."},
+      {"pdf": "258-266", "content": "Baptêmes, suite, jusqu'en 1800", "pages": "243-251"},
+      {"pdf": "268", "content": "Baptêmes hors de la paroisse 1774-1799", "pages": "17", "roman": true, "note": "Ces pages (XVII à XXIII) portent aussi les numéros 258 à 252. Des papillons sont photographiés entre elles (PDF p. 267 à 275)."},
+      {"pdf": "272-273", "content": "Baptêmes hors de la paroisse, suite", "pages": "18-19", "roman": true},
+      {"pdf": "276-279", "content": "Baptêmes hors de la paroisse, suite", "pages": "20-23", "roman": true},
+      {"pdf": "280-295", "content": "Baptêmes des bourgeois forains 1777-1790", "pages": "1-16", "roman": true, "note": "Ces pages portent aussi les numéros 259 à 274."}
+    ]
+  },
+  "Eb 126/6": {
+    "pdfPages": 185,
+    "parts": [
+      {"pdf": "4-5", "content": "Baptêmes 1800", "note": "Pages 1 A et 1 B ; PDF p. 6 : page 1 C. Répertoire des baptêmes : PDF d'Eb 126/1, p. 466-472."},
+      {"pdf": "6-183", "content": "Baptêmes 1801-1808", "pages": "1-178"}
+    ]
+  },
+  "Eb 126/7": {
+    "pdfPages": 189,
+    "parts": [
+      {"pdf": "4-187", "content": "Baptêmes 1808-1811", "pages": "1-184", "note": "Répertoire des baptêmes : PDF d'Eb 126/1, p. 473-476."}
+    ]
+  },
+  "Eb 126/8": {
+    "pdfPages": 187,
+    "parts": [
+      {"pdf": "4-114", "content": "Baptêmes 1811 et suivants", "pages": "1-111", "note": "PDF p. 114 et 115 : pages 111 A et 111 B. Répertoire séparé des baptêmes : PDF d'Eb 126/1, p. 477-486."},
+      {"pdf": "116", "content": "Baptêmes, suite", "pages": "112", "note": "PDF p. 116 et 117 : pages 112 A et 112 B."},
+      {"pdf": "118-147", "content": "Baptêmes, suite, jusqu'en 1821", "pages": "113-142"},
+      {"pdf": "149-158", "content": "Baptêmes hors paroisse 1785-1823", "pages": "144-153", "note": "Copies, faites de 1821 à 1823, d'extraits des registres d'autres paroisses."},
+      {"pdf": "160-186", "content": "Répertoire des baptêmes (Eb 126/8), incorporé"}
+    ]
+  },
+  "Ed 126/1": {
+    "pdfPages": 446,
+    "parts": [
+      {"pdf": "7-20", "content": "Naissances et baptêmes, dès 1821", "pages": "1-14"},
+      {"pdf": "23-68", "content": "Naissances et baptêmes, suite", "pages": "15-60"},
+      {"pdf": "71-116", "content": "Naissances et baptêmes, suite, jusqu'en 1823", "pages": "61-106"},
+      {"pdf": "119-163", "content": "Naissances et baptêmes 1824", "pages": "107-151"},
+      {"pdf": "165-208", "content": "Naissances et baptêmes 1825", "pages": "152-195"},
+      {"pdf": "211-257", "content": "Naissances et baptêmes 1826", "pages": "196-242"},
+      {"pdf": "259-300", "content": "Naissances et baptêmes 1827", "pages": "243-284"},
+      {"pdf": "303-347", "content": "Naissances et baptêmes 1828", "pages": "285-329"},
+      {"pdf": "349-368", "content": "Naissances et baptêmes 1829", "pages": "330-349", "note": "PDF p. 369 : page 349 bis."},
+      {"pdf": "370-393", "content": "Naissances et baptêmes 1829-1830", "pages": "350-373"},
+      {"pdf": "397-445", "content": "Répertoire des naissances et baptêmes 1821-1830"}
+    ]
+  },
+  "Ed 126/10": {
+    "pdfPages": 269,
+    "parts": [
+      {"pdf": "8-213", "content": "Annonces de mariage 1842-1857", "pages": "1-206"},
+      {"pdf": "216-260", "content": "Répertoire des annonces de mariage 1842-1857"}
+    ]
+  },
+  "Ed 126/11": {
+    "pdfPages": 188,
+    "parts": [
+      {"pdf": "6-43", "content": "Annonces de mariage 1857-1862", "pages": "1-75", "spread": true, "note": "Doubles pages."},
+      {"pdf": "44-46", "content": "Annonces de mariage 1862", "pages": "78-83", "spread": true, "anchors": [[79, 44]], "note": "Les pages 76-77 (annonces n° 256 à 263) n'ont pas été photographiées."},
+      {"pdf": "47-105", "content": "Annonces de mariage 1863 et suivants", "pages": "86-203", "spread": true, "anchors": [[87, 47]], "note": "Les pages 84-85 (annonces n° 285 à 290) n'ont pas été photographiées."},
+      {"pdf": "106-159", "content": "Annonces de mariage, suite, jusqu'en 1874", "pages": "204-310", "spread": true, "note": "PDF p. 106 : page 203 bis à gauche, page 204 à droite. PDF p. 160 : dernière page, sans numéro."},
+      {"pdf": "161-185", "content": "Répertoire des annonces de mariage 1857-1874"}
+    ]
+  },
+  "Ed 126/2": {
+    "pdfPages": 462,
+    "parts": [
+      {"pdf": "6-37", "content": "Naissances et baptêmes 1830", "pages": "1-32"},
+      {"pdf": "40-85", "content": "Naissances et baptêmes 1830-1831", "pages": "33-78"},
+      {"pdf": "88-131", "content": "Naissances et baptêmes 1831-1832", "pages": "79-122"},
+      {"pdf": "134-171", "content": "Naissances et baptêmes 1833", "pages": "123-160"},
+      {"pdf": "174-200", "content": "Naissances et baptêmes 1834", "pages": "161-187", "note": "PDF p. 201 : page 187 photographiée une seconde fois."},
+      {"pdf": "203-213", "content": "Naissances et baptêmes 1834, suite", "pages": "188-198"},
+      {"pdf": "216-249", "content": "Naissances et baptêmes 1834-1835", "pages": "199-232"},
+      {"pdf": "252-274", "content": "Naissances et baptêmes 1836", "pages": "233-255"},
+      {"pdf": "278-293", "content": "Naissances et baptêmes 1836-1837", "pages": "255-270", "note": "Deux pages portent le numéro 255 (PDF p. 274 et 278)."},
+      {"pdf": "296-311", "content": "Naissances et baptêmes 1838", "pages": "271-286"},
+      {"pdf": "314-328", "content": "Naissances et baptêmes 1839", "pages": "287-301"},
+      {"pdf": "332-347", "content": "Naissances et baptêmes 1840", "pages": "302-317"},
+      {"pdf": "350-360", "content": "Naissances et baptêmes 1841", "pages": "318-328", "note": "PDF p. 361 : page 328 photographiée une seconde fois."},
+      {"pdf": "363-367", "content": "Naissances et baptêmes 1841, suite", "pages": "329-333"},
+      {"pdf": "370-383", "content": "Naissances et baptêmes 1842", "pages": "333-346", "note": "Deux pages portent le numéro 333 (PDF p. 367 et 370). PDF p. 384 : page 346 avec un papillon."},
+      {"pdf": "386-387", "content": "Naissances et baptêmes 1842, suite", "pages": "347-348"},
+      {"pdf": "391-403", "content": "Naissances et baptêmes 1843", "pages": "348-360", "note": "Deux pages portent le numéro 348 (PDF p. 387 et 391)."},
+      {"pdf": "413-461", "content": "Répertoire des naissances et baptêmes 1830-1843"}
+    ]
+  },
+  "Ed 126/3": {
+    "pdfPages": 502,
+    "parts": [
+      {"pdf": "6-16", "content": "Naissances et baptêmes, dès 1843", "pages": "1-11", "note": "PDF p. 17 : page 11 photographiée une seconde fois."},
+      {"pdf": "19-80", "content": "Naissances et baptêmes, suite", "pages": "12-73", "note": "PDF p. 81 : page 73 photographiée une seconde fois."},
+      {"pdf": "83-84", "content": "Naissances et baptêmes, suite", "pages": "74-75", "note": "PDF p. 85 : page 75 photographiée une seconde fois."},
+      {"pdf": "87-204", "content": "Naissances et baptêmes, suite", "pages": "76-193", "note": "PDF p. 205 : page 193 photographiée une seconde fois."},
+      {"pdf": "207-244", "content": "Naissances et baptêmes, suite", "pages": "194-231", "note": "PDF p. 245 : page 231 bis."},
+      {"pdf": "246-338", "content": "Naissances et baptêmes, suite", "pages": "232-324", "note": "PDF p. 339 : page 324 photographiée une seconde fois."},
+      {"pdf": "341-432", "content": "Naissances et baptêmes, suite", "pages": "325-416", "note": "PDF p. 433 : page 416 photographiée une seconde fois."},
+      {"pdf": "435-447", "content": "Naissances et baptêmes, suite, jusqu'en 1867", "pages": "417-429"},
+      {"pdf": "453-500", "content": "Répertoire des naissances et baptêmes 1843-1867"}
+    ]
+  },
+  "Ed 126/4": {
+    "pdfPages": 277,
+    "parts": [
+      {"pdf": "10-31", "content": "Naissances et baptêmes, dès 1867", "pages": "1-22", "note": "PDF p. 32 : page 22 photographiée une seconde fois."},
+      {"pdf": "34-52", "content": "Naissances et baptêmes, suite", "pages": "23-41", "note": "PDF p. 53 : page 41 photographiée une seconde fois."},
+      {"pdf": "55-124", "content": "Naissances et baptêmes, suite", "pages": "42-111", "note": "PDF p. 125 : page 111 photographiée une seconde fois."},
+      {"pdf": "127-191", "content": "Naissances et baptêmes, suite", "pages": "112-176", "note": "PDF p. 192 : page 176 photographiée une seconde fois."},
+      {"pdf": "194-222", "content": "Naissances et baptêmes, suite, jusqu'en 1875", "pages": "177-205"},
+      {"pdf": "228-275", "content": "Répertoire des naissances et baptêmes 1867-1875"}
+    ]
+  },
+  "Ed 126/5": {
+    "pdfPages": 514,
+    "parts": [
+      {"pdf": "6-9", "content": "Mariages 1821", "pages": "1-4"},
+      {"pdf": "12-16", "content": "Mariages, suite", "pages": "5-9"},
+      {"pdf": "20-27", "content": "Mariages 1823", "pages": "10-17"},
+      {"pdf": "30-35", "content": "Mariages 1824", "pages": "18-23"},
+      {"pdf": "38-42", "content": "Mariages 1825", "pages": "24-28"},
+      {"pdf": "46-49", "content": "Mariages 1826", "pages": "29-32"},
+      {"pdf": "52-63", "content": "Mariages 1827", "pages": "33-44"},
+      {"pdf": "66-70", "content": "Mariages 1828", "pages": "45-49"},
+      {"pdf": "74-78", "content": "Mariages 1829", "pages": "49-53", "note": "Deux pages portent le numéro 49 (PDF p. 70 et 74)."},
+      {"pdf": "79-84", "content": "Mariages 1829-1830", "pages": "53-58", "note": "Deux pages portent le numéro 53 (PDF p. 78 et 79)."},
+      {"pdf": "88-99", "content": "Mariages 1830", "pages": "59-70"},
+      {"pdf": "102-113", "content": "Mariages 1831", "pages": "71-82"},
+      {"pdf": "116-127", "content": "Mariages 1832", "pages": "83-94"},
+      {"pdf": "130-145", "content": "Mariages 1833", "pages": "95-110"},
+      {"pdf": "148-165", "content": "Mariages 1834", "pages": "111-128"},
+      {"pdf": "168-193", "content": "Mariages 1835-1836", "pages": "129-154"},
+      {"pdf": "196-210", "content": "Mariages 1836", "pages": "155-169"},
+      {"pdf": "215-228", "content": "Mariages 1837", "pages": "170-183"},
+      {"pdf": "230-236", "content": "Mariages 1838", "pages": "184-190"},
+      {"pdf": "240-247", "content": "Mariages 1839", "pages": "191-198"},
+      {"pdf": "250-253", "content": "Mariages 1840", "pages": "199-202"},
+      {"pdf": "256-263", "content": "Mariages 1841", "pages": "203-210"},
+      {"pdf": "265", "content": "Mariages 1841", "pages": "210", "note": "Deux pages portent le numéro 210 (PDF p. 263 et 265)."},
+      {"pdf": "268-279", "content": "Mariages 1842", "pages": "211-222"},
+      {"pdf": "282-289", "content": "Mariages 1843", "pages": "223-230"},
+      {"pdf": "292-303", "content": "Mariages, suite", "pages": "231-242"},
+      {"pdf": "306-317", "content": "Mariages 1845", "pages": "243-254"},
+      {"pdf": "320-331", "content": "Mariages, suite", "pages": "255-266"},
+      {"pdf": "334-339", "content": "Mariages, suite", "pages": "267-272"},
+      {"pdf": "342-347", "content": "Mariages, suite", "pages": "273-278"},
+      {"pdf": "350-353", "content": "Mariages, suite", "pages": "279-282"},
+      {"pdf": "356-375", "content": "Mariages, suite", "pages": "283-302"},
+      {"pdf": "378-399", "content": "Mariages, suite", "pages": "303-324"},
+      {"pdf": "402-431", "content": "Mariages, suite", "pages": "325-354"},
+      {"pdf": "434-456", "content": "Mariages, suite", "pages": "355-377"},
+      {"pdf": "457", "content": "Mariages 1853", "pages": "377", "note": "Deux pages portent le numéro 377 (PDF p. 456 et 457)."},
+      {"pdf": "465-512", "content": "Répertoire des mariages 1821-1853"}
+    ]
+  },
+  "Ed 126/6": {
+    "pdfPages": 339,
+    "parts": [
+      {"pdf": "10-110", "content": "Mariages 1853 et suivants", "pages": "1-101", "note": "PDF p. 111 : page 101 photographiée une seconde fois."},
+      {"pdf": "113-222", "content": "Mariages, suite", "pages": "102-211", "note": "PDF p. 223 : page 211 photographiée une seconde fois."},
+      {"pdf": "225-284", "content": "Mariages, suite", "pages": "212-271"},
+      {"pdf": "288-337", "content": "Répertoire des mariages 1853-1875"}
+    ]
+  },
+  "Ed 126/7": {
+    "pdfPages": 512,
+    "parts": [
+      {"pdf": "6-10", "content": "Décès 1821", "pages": "1-5"},
+      {"pdf": "14-28", "content": "Décès, suite", "pages": "6-20"},
+      {"pdf": "32-38", "content": "Décès 1823", "pages": "21-27"},
+      {"pdf": "42-51", "content": "Décès 1824", "pages": "28-37"},
+      {"pdf": "54-67", "content": "Décès 1825", "pages": "38-51"},
+      {"pdf": "70-83", "content": "Décès 1826", "pages": "52-65"},
+      {"pdf": "87-94", "content": "Décès 1827", "pages": "66-73", "note": "PDF p. 86 : page sans numéro (« 71 » biffé)."},
+      {"pdf": "98-108", "content": "Décès 1828", "pages": "74-84"},
+      {"pdf": "112-127", "content": "Décès 1829-1830", "pages": "85-100"},
+      {"pdf": "130-143", "content": "Décès 1830", "pages": "101-114"},
+      {"pdf": "146-157", "content": "Décès 1831", "pages": "115-126"},
+      {"pdf": "160-175", "content": "Décès 1832", "pages": "127-142"},
+      {"pdf": "178-199", "content": "Décès 1832-1833", "pages": "143-164"},
+      {"pdf": "202-221", "content": "Décès 1834", "pages": "165-184"},
+      {"pdf": "224-239", "content": "Décès 1835", "pages": "185-200"},
+      {"pdf": "242-250", "content": "Décès 1836", "pages": "201-209"},
+      {"pdf": "254-264", "content": "Décès 1836-1837", "pages": "209-219", "note": "Deux pages portent le numéro 209 (PDF p. 250 et 254)."},
+      {"pdf": "268-275", "content": "Décès 1838", "pages": "220-227"},
+      {"pdf": "278-287", "content": "Décès, suite", "pages": "228-237"},
+      {"pdf": "290-299", "content": "Décès 1840", "pages": "238-247"},
+      {"pdf": "302-315", "content": "Décès 1841", "pages": "248-261"},
+      {"pdf": "318-323", "content": "Décès, suite", "pages": "262-267"},
+      {"pdf": "326-335", "content": "Décès, suite", "pages": "268-277"},
+      {"pdf": "338-346", "content": "Décès, suite", "pages": "278-286"},
+      {"pdf": "350-357", "content": "Décès, suite", "pages": "287-294"},
+      {"pdf": "360-367", "content": "Décès, suite", "pages": "295-302"},
+      {"pdf": "370-377", "content": "Décès, suite", "pages": "303-310"},
+      {"pdf": "380-391", "content": "Décès, suite", "pages": "311-322"},
+      {"pdf": "394-399", "content": "Décès, suite", "pages": "323-328"},
+      {"pdf": "402-409", "content": "Décès, suite", "pages": "329-336"},
+      {"pdf": "412-419", "content": "Décès, suite", "pages": "337-344"},
+      {"pdf": "422-427", "content": "Décès, suite", "pages": "345-350"},
+      {"pdf": "430-447", "content": "Décès, suite", "pages": "351-368"},
+      {"pdf": "450-455", "content": "Décès, suite", "pages": "369-374"},
+      {"pdf": "463-509", "content": "Répertoire des décès 1821-1854"}
+    ]
+  },
+  "Ed 126/8": {
+    "pdfPages": 304,
+    "parts": [
+      {"pdf": "6-33", "content": "Décès 1854 et suivants", "pages": "1-28", "note": "PDF p. 34 : page 28 bis."},
+      {"pdf": "35-248", "content": "Décès, suite", "pages": "29-242"},
+      {"pdf": "255-302", "content": "Répertoire des décès 1854-1875"}
+    ]
+  },
+  "Ed 126/9": {
+    "pdfPages": 383,
+    "parts": [
+      {"pdf": "8-122", "content": "Annonces de mariage 1821-1828", "pages": "1-115", "note": "PDF p. 123-125 : pages 114 b, 115 b et 115 c."},
+      {"pdf": "126-148", "content": "Annonces de mariage 1828-1829", "pages": "116-138"},
+      {"pdf": "149-377", "content": "Annonces de mariage 1829-1842", "pages": "138-366", "note": "Deux pages portent le numéro 138 (PDF p. 148 et 149). À la fin du registre, des numéros plus anciens sont biffés à côté de ceux-ci."}
+    ]
+  },
+  "Ed 18 bis/1": {
+    "pdfPages": 542,
+    "parts": [
+      {"pdf": "10-42", "content": "Naissances et baptêmes 1836 et suivants", "pages": "1-33"},
+      {"pdf": "46-61", "content": "Naissances et baptêmes, suite", "pages": "34-49"},
+      {"pdf": "62-86", "content": "Naissances et baptêmes, suite", "pages": "49-73", "note": "Deux pages portent le numéro 49 (PDF p. 61 et 62). PDF p. 87 : page 73 photographiée une seconde fois."},
+      {"pdf": "88-461", "content": "Naissances et baptêmes, suite", "pages": "74-447"},
+      {"pdf": "462-490", "content": "Naissances et baptêmes 1867-1868", "pages": "450-478", "note": "Les pages 448 et 449 (naissances n° 1356 à 1361, début 1867) n'ont pas été photographiées."},
+      {"pdf": "495-540", "content": "Répertoire des naissances et baptêmes 1836-1868"}
+    ]
+  },
+  "Ed 18 bis/2": {
+    "pdfPages": 210,
+    "parts": [
+      {"pdf": "10-22", "content": "Naissances et baptêmes 1868-1869", "pages": "1-13", "note": "PDF p. 23 : page 13 photographiée une seconde fois."},
+      {"pdf": "24-89", "content": "Naissances et baptêmes, suite", "pages": "14-79", "note": "PDF p. 90 : page 79 photographiée une seconde fois."},
+      {"pdf": "91-94", "content": "Naissances et baptêmes, suite", "pages": "80-83", "note": "PDF p. 95 : page 83 photographiée une seconde fois."},
+      {"pdf": "96-111", "content": "Naissances et baptêmes, suite", "pages": "84-99", "note": "PDF p. 112 : page 99 photographiée une seconde fois."},
+      {"pdf": "113-149", "content": "Naissances et baptêmes, suite", "pages": "100-136", "note": "PDF p. 150 : page 136 photographiée une seconde fois."},
+      {"pdf": "151-156", "content": "Naissances et baptêmes 1875", "pages": "137-142"},
+      {"pdf": "161-208", "content": "Répertoire des naissances et baptêmes 1868-1875"}
+    ]
+  },
+  "Ed 18 bis/3": {
+    "pdfPages": 362,
+    "parts": [
+      {"pdf": "8-10", "content": "Mariages 1836 et suivants", "pages": "1-3", "note": "PDF p. 11 : formulaire vierge."},
+      {"pdf": "12-17", "content": "Mariages, suite", "pages": "4-9", "note": "PDF p. 18-19 : formulaires vierges."},
+      {"pdf": "20-133", "content": "Mariages, suite", "pages": "10-123"},
+      {"pdf": "134-137", "content": "Mariages 1855", "pages": "123-126", "note": "Deux pages portent le numéro 123 (PDF p. 133 et 134)."},
+      {"pdf": "138-139", "content": "Mariages 1855", "pages": "126-127", "note": "Deux pages portent le numéro 126, corrigé à la plume (PDF p. 137 et 138). La numérotation saute 128."},
+      {"pdf": "140-152", "content": "Mariages 1856-1858", "pages": "129-141", "note": "PDF p. 153 : page 141 photographiée une seconde fois."},
+      {"pdf": "154-205", "content": "Mariages 1858-1864", "pages": "142-193", "note": "PDF p. 206 : page 193 photographiée une seconde fois."},
+      {"pdf": "207-306", "content": "Mariages 1864-1875", "pages": "194-293"},
+      {"pdf": "313-360", "content": "Répertoire des mariages 1836-1875"}
+    ]
+  },
+  "Ed 18 bis/4": {
+    "pdfPages": 410,
+    "parts": [
+      {"pdf": "8-23", "content": "Décès 1836 et suivants", "pages": "1-16"},
+      {"pdf": "24-34", "content": "Décès, suite", "pages": "16-26", "note": "Deux pages portent le numéro 16 (PDF p. 23 et 24)."},
+      {"pdf": "36-54", "content": "Décès, suite", "pages": "27-45"},
+      {"pdf": "55-147", "content": "Décès 1842-1854", "pages": "48-140", "note": "Les pages 46 et 47 (décès n° 136 à 140, fin 1841) n'ont pas été photographiées. PDF p. 148 : page 140 photographiée une seconde fois."},
+      {"pdf": "149-280", "content": "Décès 1854-1869", "pages": "141-272", "note": "PDF p. 281 : page 272 photographiée une seconde fois."},
+      {"pdf": "282-351", "content": "Décès 1869-1875", "pages": "273-342"},
+      {"pdf": "357-408", "content": "Répertoire des décès 1836-1875"}
+    ]
+  },
+  "Ed 18 bis/5": {
+    "pdfPages": 265,
+    "parts": [
+      {"pdf": "8-202", "content": "Annonces de mariage 1837-1875", "pages": "1-195"},
+      {"pdf": "203-251", "content": "Répertoire des annonces de mariage 1837-1875"},
+      {"pdf": "255-262", "content": "Catéchumènes 1836-1843 (tête-bêche)", "pages": "201-208", "note": "Numéros au crayon au bas des pages. La première admission date du 3 septembre 1836 ; l'inventaire commence au 24 mars 1837."}
+    ]
   }
 }
