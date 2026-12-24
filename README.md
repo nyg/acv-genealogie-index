@@ -78,6 +78,7 @@ Le script fonctionne aussi sur le catalogue du [Staatsarchiv Zürich](https://su
 | Commande | Effet |
 | --- | --- |
 | ← et → | changer de page (les pages voisines sont chargées à l'avance) |
+| −10 et +10, ou Maj + ← et Maj + → | reculer ou avancer de 10 pages |
 | clic sur la page | agrandir à la largeur de l'écran |
 | + et − | régler le zoom |
 | R | faire pivoter la page |

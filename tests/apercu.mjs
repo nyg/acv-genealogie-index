@@ -27,6 +27,28 @@ const viewerPage = () => {
   return { root, dom: { readyState: "complete", createElement: () => host, body: { append() {} }, querySelector: () => null, querySelectorAll: () => [] } };
 };
 
+const openViewer = async (page, pageCount) => {
+  const { root, dom } = viewerPage();
+  const elements = new Map();
+  root.querySelector = selector => {
+    if (!elements.has(selector)) {
+      const clicks = [];
+      elements.set(selector, { ...fakeElement(), addEventListener: (type, listener) => type === "click" && clicks.push(listener), click: () => clicks.forEach(listener => listener()) });
+    }
+    return elements.get(selector);
+  };
+  dom.body.append = host => { host.isConnected = true; };
+  const doc = { url: "a.pdf", size: 0, pages: Array(pageCount) };
+  const listeners = {};
+  run(`https://davel-vd.ch/a#apercu=&page=${page}&pdf=a.pdf&titre=A`, new Map(), dom, { listeners, window: { pdf: { state: {}, openDoc: async () => doc, imageOf: () => new Promise(() => {}) } } });
+  await flush();
+  return {
+    $: root.querySelector,
+    page: () => root.querySelector(".page").value,
+    press: (key, shiftKey = false) => listeners.keydown({ key, shiftKey, composedPath: () => [{}], preventDefault() {}, stopPropagation() {} }),
+  };
+};
+
 const flush = () => new Promise(resolve => setTimeout(resolve));
 
 const fakePdfjs = () => {
@@ -36,7 +58,7 @@ const fakePdfjs = () => {
   return { requests, load: async () => ({ getDocument: options => { requests.push(options); return { promise: Promise.resolve(pdf) }; } }) };
 };
 
-const run = (href, storage = new Map(), dom = {}) => {
+const run = (href, storage = new Map(), dom = {}, { window = {}, listeners = {} } = {}) => {
   const url = new URL(href);
   const replaced = [];
   const events = [];
@@ -47,7 +69,7 @@ const run = (href, storage = new Map(), dom = {}) => {
     Event: class { constructor(type) { this.type = type; } },
     history: { replaceState: (state, title, target) => replaced.push(target) },
     sessionStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key) },
-    addEventListener() {},
+    addEventListener: (type, listener) => { listeners[type] = listener; },
     URLSearchParams,
     setTimeout,
     ResizeObserver: class { observe() {} },
@@ -56,7 +78,7 @@ const run = (href, storage = new Map(), dom = {}) => {
     Worker: class { postMessage() {} },
     Blob: class {},
     URL: { createObjectURL: () => "" },
-    window: {},
+    window,
   }));
   return { replaced, events, dataset, storage };
 };
@@ -129,6 +151,19 @@ const tests = {
     await flush();
     assert.match(root.innerHTML, /Page précédente/);
     assert.doesNotMatch(root.innerHTML, /Vorherige Seite/);
+  },
+  "les boutons −10 et +10 changent de dix pages, sans sortir du PDF": async () => {
+    const { $, page } = await openViewer(6, 30);
+    const visit = selector => { $(selector).click(); return page(); };
+    assert.deepEqual([".jump-forward", ".jump-forward", ".jump-forward"].map(visit), [16, 26, 30]);
+    assert.deepEqual([".jump-back", ".jump-forward"].map(selector => $(selector).disabled), [false, true]);
+    assert.deepEqual([".jump-back", ".jump-back", ".jump-back"].map(visit), [20, 10, 1]);
+    assert.deepEqual([".jump-back", ".jump-forward"].map(selector => $(selector).disabled), [true, false]);
+  },
+  "les flèches changent d'une page, ou de dix avec Maj": async () => {
+    const { page, press } = await openViewer(6, 30);
+    const visit = (key, shiftKey) => { press(key, shiftKey); return page(); };
+    assert.deepEqual([visit("ArrowRight"), visit("ArrowRight", true), visit("ArrowLeft", true), visit("ArrowLeft")], [7, 17, 7, 6]);
   },
   "le catalogue de Zurich ignore la page en attente de davel-vd.ch": () => {
     const pending = new Map([["acv-apercu", JSON.stringify({ path: "/detail.aspx?id=316880", hash: HASH })]]);
