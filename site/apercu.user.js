@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Registres vaudois : aperçu des PDF
 // @namespace    https://nyg.github.io/acv-genealogie-index/
-// @version      1.3.4
+// @version      1.4.0
 // @description  Affiche une page d'un PDF de davel-vd.ch ou du Staatsarchiv Zürich sans télécharger le fichier entier, avec le sommaire des registres indexés.
 // @match        https://davel-vd.ch/*
 // @match        https://suche.staatsarchiv.djiktzh.ch/*
@@ -20,6 +20,7 @@
   const ZOOM_KEY = 'acv-apercu-zoom';
   const TOC_KEY = 'acv-apercu-sommaire';
   const ZOOMS = [0, 1, 1.5, 2, 3, 4];
+  const PAGE_JUMP = 10;
   const PREFETCH_DELAY_MS = 1500;
   const NAVIGATION_DELAY_MS = 150;
   const STAGE_PADDING = 8;
@@ -46,6 +47,8 @@
       browse: 'Feuilleter le PDF page par page',
       previous: 'Page précédente (←)',
       next: 'Page suivante (→)',
+      jumpBack: `Reculer de ${PAGE_JUMP} pages (Maj + ←)`,
+      jumpForward: `Avancer de ${PAGE_JUMP} pages (Maj + →)`,
       pdfPage: 'PDF p.',
       zoomOut: 'Réduire (−)',
       fit: 'Ajuster',
@@ -64,6 +67,8 @@
       browse: 'PDF seitenweise durchblättern',
       previous: 'Vorherige Seite (←)',
       next: 'Nächste Seite (→)',
+      jumpBack: `${PAGE_JUMP} Seiten zurück (Umschalt + ←)`,
+      jumpForward: `${PAGE_JUMP} Seiten vor (Umschalt + →)`,
       pdfPage: 'PDF S.',
       zoomOut: 'Verkleinern (−)',
       fit: 'Einpassen',
@@ -139,7 +144,7 @@
     .context { min-width: 0; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .title { font-weight: 600; margin-right: 4px; }
     .tools { justify-content: flex-end; }
-    @media (max-width: 1000px) {
+    @media (max-width: 1100px) {
       .bar { display: flex; flex-wrap: wrap; }
       .controls, .tools { flex-wrap: wrap; }
       .tools { margin-left: auto; }
@@ -187,8 +192,10 @@
           <div class="controls">
             <button class="cell toc-toggle" title="Sommaire du registre (S)" hidden>☰</button>
             <span class="cell">
+              <button class="jump-back" title="${text.jumpBack}">−${PAGE_JUMP}</button>
               <button class="prev" title="${text.previous}">←</button>
               <button class="next" title="${text.next}">→</button>
+              <button class="jump-forward" title="${text.jumpForward}">+${PAGE_JUMP}</button>
             </span>
             <span class="cell">
               <label>${text.pdfPage} <input class="page" inputmode="numeric" autocomplete="off"></label>
@@ -338,8 +345,8 @@
       registerInput.value = '';
       $('.also').replaceChildren();
       markPosition();
-      $('.prev').disabled = n === 1;
-      $('.next').disabled = n === doc.pages.length;
+      $('.prev').disabled = $('.jump-back').disabled = n === 1;
+      $('.next').disabled = $('.jump-forward').disabled = n === doc.pages.length;
       $('.full').href = `${doc.url}#page=${n}`;
       history.replaceState(null, '', `#${new URLSearchParams({ apercu: '', page: n, pdf: path, titre: title })}`);
       whenReady(() => {
@@ -428,8 +435,8 @@
     };
 
     const keys = {
-      ArrowLeft: () => show(current - 1),
-      ArrowRight: () => show(current + 1),
+      ArrowLeft: event => show(current - (event.shiftKey ? PAGE_JUMP : 1)),
+      ArrowRight: event => show(current + (event.shiftKey ? PAGE_JUMP : 1)),
       '+': () => stepZoom(1),
       '=': () => stepZoom(1),
       '-': () => stepZoom(-1),
@@ -446,7 +453,7 @@
       if (event.composedPath()[0].tagName === 'INPUT' && event.key !== 'Escape') return;
       event.preventDefault();
       event.stopPropagation();
-      action();
+      action(event);
     }, true);
     image.addEventListener('click', event => {
       const box = stage.getBoundingClientRect();
@@ -460,6 +467,8 @@
     $('.toc-toggle').addEventListener('click', toggleToc);
     $('.prev').addEventListener('click', () => show(current - 1));
     $('.next').addEventListener('click', () => show(current + 1));
+    $('.jump-back').addEventListener('click', () => show(current - PAGE_JUMP));
+    $('.jump-forward').addEventListener('click', () => show(current + PAGE_JUMP));
     $('.zoom-out').addEventListener('click', () => stepZoom(-1));
     $('.fit').addEventListener('click', () => setZoom(0));
     $('.zoom-in').addEventListener('click', () => stepZoom(1));
