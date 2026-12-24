@@ -275,3 +275,5 @@ Lectures de `pdf-pages.json` qui n'ont pas été faites sur l'image : un numéro
 | Ed 71/57 | 362 | Billet quadrillé lu « 357 b », photographié après la p. 353 (PDF 360-361) : vérifier s'il se lit « 353 b ». |
 | Ed 71/59 | 394 | Page sans numéro après la p. 382 (PDF 393), écrite en tête seulement : contenu non lu (clôture du registre ou dernier acte). |
 | Ed 71/65 | 6 | P. 1 sans numéro visible en haut de page ; PDF 7 = p. 2, PDF 8 = p. 3. |
+| Eb 1/2 | 7, 8 | Pp. 0-1 déduites (PDF 9 = p. 2) : deux pages blanches, sans numéro en haut de page. |
+| Eb 126/14 | 35-38 | Pp. 30 et 31 laissées sans numéro : deux tableaux photographiés chacun sur deux images, entre la p. 29 (PDF 34) et la p. 32 (PDF 39). |

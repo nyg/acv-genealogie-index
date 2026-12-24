@@ -119,5 +119,8 @@
  {"cote": "SB 115/286", "field": "Dates", "published": "1916-1917", "corrected": "1916-1920"},
  {"cote": "Ec 18 bis/2", "field": "Dates", "published": "1839-1875", "corrected": "1837-1875"},
  {"cote": "SB 269/56/2", "field": "Dates", "published": "1929 décembre 29", "corrected": "1928 décembre 29"},
- {"cote": "Ed 73/1", "field": "Portée et contenu", "published": "3 mars 18)", "corrected": "3 mars 1851)"}
+ {"cote": "Ed 73/1", "field": "Portée et contenu", "published": "3 mars 18)", "corrected": "3 mars 1851)"},
+ {"cote": "Ed 18 bis/5", "field": "Titre", "published": "catéchumènes 1837-1875.", "corrected": "catéchumènes 1836-1875."},
+ {"cote": "Ed 18 bis/5", "field": "Date(s)", "published": "1837-03-24", "corrected": "1836-09-03"},
+ {"cote": "Ed 18 bis/5", "field": "Portée et contenu", "published": "1837 mars 24", "corrected": "1836 septembre 3"}
 ]
